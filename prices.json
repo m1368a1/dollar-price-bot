@@ -1,90 +1,90 @@
 {
-  "timestamp": "2026-11-30 11:40",
-  "usd_sell": 299400,
-  "usd_buy": 299200,
-  "gold_18k": 25947643,
-  "btc_usd": 59545.33,
-  "fear_greed": 19,
-  "btc_dominance": 58.5,
-  "market_cap": 2040000000000.0,
-  "market_volume": 60000000000.0,
-  "market_change": -0.88,
+  "timestamp": "2026-12-01 02:13",
+  "usd_sell": 297800,
+  "usd_buy": 297600,
+  "gold_18k": 25797589,
+  "btc_usd": 59563.86,
+  "fear_greed": 12,
+  "btc_dominance": 57.6,
+  "market_cap": 2080000000000.0,
+  "market_volume": 70000000000.0,
+  "market_change": -1.63,
   "top10": [
     {
       "symbol": "btc",
-      "price": 59593,
-      "change_24h": 0.90313,
-      "market_cap": 1198958356096
+      "price": 59599,
+      "change_24h": -0.40714,
+      "market_cap": 1198291368228
     },
     {
       "symbol": "eth",
-      "price": 1661.99,
-      "change_24h": 1.6736,
-      "market_cap": 203201505664
+      "price": 1667.39,
+      "change_24h": 1.02669,
+      "market_cap": 203693698172
     },
     {
       "symbol": "usdt",
-      "price": 0.999122,
-      "change_24h": -0.02048,
-      "market_cap": 173546406395
+      "price": 0.999054,
+      "change_24h": -0.03345,
+      "market_cap": 173181495197
     },
     {
       "symbol": "bnb",
-      "price": 552.42,
-      "change_24h": 1.02561,
-      "market_cap": 72651796198
+      "price": 554.62,
+      "change_24h": 0.2027,
+      "market_cap": 72908060251
     },
     {
       "symbol": "usdc",
-      "price": 0.999587,
-      "change_24h": -0.02129,
-      "market_cap": 69211817677
+      "price": 0.999537,
+      "change_24h": -0.0101,
+      "market_cap": 69287367389
     },
     {
       "symbol": "xrp",
-      "price": 0.939289,
-      "change_24h": 1.55984,
-      "market_cap": 59666173121
+      "price": 0.944323,
+      "change_24h": 1.20495,
+      "market_cap": 59907600434
     },
     {
       "symbol": "sol",
-      "price": 71.31,
-      "change_24h": 1.23301,
-      "market_cap": 42262089399
+      "price": 72.71,
+      "change_24h": 2.29915,
+      "market_cap": 43049035608
     },
     {
       "symbol": "figr_heloc",
-      "price": 1.056,
+      "price": 1.045,
       "change_24h": null,
-      "market_cap": 28986379242
+      "market_cap": 28690961966
     },
     {
       "symbol": "trx",
-      "price": 0.29717,
-      "change_24h": -0.25391,
-      "market_cap": 28248107827
+      "price": 0.287191,
+      "change_24h": -3.52066,
+      "market_cap": 27291576813
     },
     {
       "symbol": "hype",
-      "price": 65.56,
-      "change_24h": 4.85558,
-      "market_cap": 15584377967
+      "price": 67.58,
+      "change_24h": 4.37169,
+      "market_cap": 16033541847
     }
   ],
   "signal": {
-    "score": 45,
+    "score": 65,
     "label": "🟢 سیگنال خرید",
     "factors": [
       {
-        "text": "ترس شدید (19/100)",
+        "text": "ترس شدید (12/100)",
         "tone": "neutral"
       },
       {
-        "text": "روند بیتکوین: خنثی؛ -2.9% در ۷ روز",
+        "text": "روند بیتکوین: خنثی؛ -2.4% در ۷ روز",
         "tone": "neutral"
       },
       {
-        "text": "BTC +1.9% در ۲۴ ساعت",
+        "text": "BTC -0.5% در ۲۴ ساعت",
         "tone": "neutral"
       },
       {
@@ -92,12 +92,16 @@
         "tone": "neutral"
       },
       {
-        "text": "اشباع فروش (30) — فرصت خرید",
+        "text": "اشباع فروش (29) — فرصت خرید",
         "tone": "bearish"
+      },
+      {
+        "text": "انگولفینگ صعودی (Bullish Engulfing) — نشانه صعود",
+        "tone": "bullish"
       }
     ],
-    "confidence": 72,
-    "updated": "2026-11-30 11:40"
+    "confidence": 82,
+    "updated": "2026-12-01 02:13"
   },
   "whales": {
     "unconfirmed": {
@@ -113,252 +117,222 @@
   },
   "news_investing": [
     {
-      "title": "Lucid Capital Markets سهام Vicore Pharma را با پتانسیل دارویی Buy on IPF آغاز می کند",
-      "date": "2026-11-30 11:28",
-      "source": "Investing.com"
-    },
-    {
-      "title": "ارزش سهام اروپا در بالاترین حد یک هفته قبل از آمار تورم کلیدی است",
-      "date": "2026-11-30 11:24",
-      "source": "Investing.com"
-    },
-    {
-      "title": "نفت برای اولین افت ماهانه از ژوئن در بحبوحه مازاد پیش‌رو است",
-      "date": "2026-11-30 11:19",
-      "source": "Investing.com"
-    },
-    {
-      "title": "رتبه بندی سهام گلدمن ساکس در چشم انداز بازار سرمایه به خرید توسط UBS ارتقا یافت",
-      "date": "2026-11-30 11:18",
+      "title": "با توجه به اینکه اختلالات خاورمیانه با نگرانی مازاد عرضه مقابله می کند، قیمت نفت بالاتر می رود",
+      "date": "2026-12-01 01:48",
       "source": "Investing.com"
     }
   ],
   "news_bloomberg": [
     {
-      "title": "پس از بازگرداندن درجه سرمایه گذاری S&P، اوراق قرضه آفریقای جنوبی افزایش یافت",
+      "title": "سهام آسیایی به‌عنوان پیشروهای فنی پیشرفت می‌کنند، اوراق قرضه ثابت هستند: بازارها بسته می‌شوند",
       "date": "Mon, 30 Nov 2026",
       "source": "Bloomberg"
     },
     {
-      "title": "معامله‌گران اوراق قرضه داده‌های شغلی را برای سرنخ‌هایی در مسیر افزایش نرخ فدرال رزرو بررسی می‌کنند",
-      "date": "Sun, 29 Nov 2026",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "سهام جهانی با گسترش تجارت هوش مصنوعی افزایش یافت: بازارها بسته می شوند",
-      "date": "Sun, 29 Nov 2026",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "نفت در آستانه اولین کاهش ماهانه خود از ژوئن است",
+      "title": "آخرین اخبار و تحلیل بازار نفت برای 1 دسامبر",
       "date": "Mon, 30 Nov 2026",
       "source": "Bloomberg"
     },
     {
-      "title": "هند وام دهندگان طلای هند، مناپورام را کاهش دادند زیرا RBI بررسی ریسک وام را افزایش می دهد",
-      "date": "Mon, 30 Nov 2026",
+      "title": "بازگشت مجدد هند، بازار عرضه اولیه سهام را برای رکورد در ماه دسامبر در مسیری ثبت کرد",
+      "date": "Tue, 01 Dec 2026",
       "source": "Bloomberg"
     },
     {
-      "title": "امارات متحده عربی موافقت کرد که ژاپن را برای تکمیل ذخایر نفت خام خود کمک کند",
-      "date": "Mon, 30 Nov 2026",
+      "title": "چگونه چین یوان را مدیریت می کند: نرخ های مبادله، ابزارهای ارز توضیح داده شده است",
+      "date": "Tue, 01 Dec 2026",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "کانادا می گوید، رویای احیای خط لوله نفت کی استون XL ترامپ به آمریکا بستگی دارد",
+      "date": "Tue, 01 Dec 2026",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "طلا به‌عنوان شرط‌های افزایش نرخ کاهش می‌یابد، بازیابی مبتنی بر ارزش سهام جبران می‌شود",
+      "date": "Tue, 01 Dec 2026",
       "source": "Bloomberg"
     }
   ],
   "news": [
     {
-      "title": "Lucid Capital Markets سهام Vicore Pharma را با پتانسیل دارویی Buy on IPF آغاز می کند",
-      "date": "2026-11-30 11:28",
+      "title": "با توجه به اینکه اختلالات خاورمیانه با نگرانی مازاد عرضه مقابله می کند، قیمت نفت بالاتر می رود",
+      "date": "2026-12-01 01:48",
       "source": "Investing.com"
     },
     {
-      "title": "ارزش سهام اروپا در بالاترین حد یک هفته قبل از آمار تورم کلیدی است",
-      "date": "2026-11-30 11:24",
-      "source": "Investing.com"
-    },
-    {
-      "title": "نفت برای اولین افت ماهانه از ژوئن در بحبوحه مازاد پیش‌رو است",
-      "date": "2026-11-30 11:19",
-      "source": "Investing.com"
-    },
-    {
-      "title": "رتبه بندی سهام گلدمن ساکس در چشم انداز بازار سرمایه به خرید توسط UBS ارتقا یافت",
-      "date": "2026-11-30 11:18",
-      "source": "Investing.com"
-    },
-    {
-      "title": "پس از بازگرداندن درجه سرمایه گذاری S&P، اوراق قرضه آفریقای جنوبی افزایش یافت",
+      "title": "سهام آسیایی به‌عنوان پیشروهای فنی پیشرفت می‌کنند، اوراق قرضه ثابت هستند: بازارها بسته می‌شوند",
       "date": "Mon, 30 Nov 2026",
       "source": "Bloomberg"
     },
     {
-      "title": "معامله‌گران اوراق قرضه داده‌های شغلی را برای سرنخ‌هایی در مسیر افزایش نرخ فدرال رزرو بررسی می‌کنند",
-      "date": "Sun, 29 Nov 2026",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "سهام جهانی با گسترش تجارت هوش مصنوعی افزایش یافت: بازارها بسته می شوند",
-      "date": "Sun, 29 Nov 2026",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "نفت در آستانه اولین کاهش ماهانه خود از ژوئن است",
+      "title": "آخرین اخبار و تحلیل بازار نفت برای 1 دسامبر",
       "date": "Mon, 30 Nov 2026",
       "source": "Bloomberg"
     },
     {
-      "title": "هند وام دهندگان طلای هند، مناپورام را کاهش دادند زیرا RBI بررسی ریسک وام را افزایش می دهد",
-      "date": "Mon, 30 Nov 2026",
+      "title": "بازگشت مجدد هند، بازار عرضه اولیه سهام را برای رکورد در ماه دسامبر در مسیری ثبت کرد",
+      "date": "Tue, 01 Dec 2026",
       "source": "Bloomberg"
     },
     {
-      "title": "امارات متحده عربی موافقت کرد که ژاپن را برای تکمیل ذخایر نفت خام خود کمک کند",
-      "date": "Mon, 30 Nov 2026",
+      "title": "چگونه چین یوان را مدیریت می کند: نرخ های مبادله، ابزارهای ارز توضیح داده شده است",
+      "date": "Tue, 01 Dec 2026",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "کانادا می گوید، رویای احیای خط لوله نفت کی استون XL ترامپ به آمریکا بستگی دارد",
+      "date": "Tue, 01 Dec 2026",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "طلا به‌عنوان شرط‌های افزایش نرخ کاهش می‌یابد، بازیابی مبتنی بر ارزش سهام جبران می‌شود",
+      "date": "Tue, 01 Dec 2026",
       "source": "Bloomberg"
     }
   ],
   "trends": {
-    "updated": "2026-11-30 11:40",
+    "updated": "2026-12-01 02:13",
     "gainers_24h": [
       {
-        "symbol": "rain",
-        "name": "Rain",
-        "price": 0.00302849,
-        "chg": 53.6
+        "symbol": "btw",
+        "name": "Bitway",
+        "price": 2.04,
+        "chg": 20.71
       },
       {
         "symbol": "zec",
         "name": "Zcash",
-        "price": 767.81,
-        "chg": 7.48
+        "price": 831.82,
+        "chg": 9.26
       },
       {
-        "symbol": "hype",
-        "name": "Hyperliquid",
-        "price": 65.56,
-        "chg": 4.86
-      },
-      {
-        "symbol": "cc",
-        "name": "Canton",
-        "price": 0.074764,
-        "chg": 4.54
-      },
-      {
-        "symbol": "shib",
-        "name": "Shiba Inu",
-        "price": 3.66e-06,
-        "chg": 4.31
-      }
-    ],
-    "losers_24h": [
-      {
-        "symbol": "xmr",
-        "name": "Monero",
-        "price": 389.41,
-        "chg": -8.58
-      },
-      {
-        "symbol": "qnt",
-        "name": "Quant",
-        "price": 135.95,
-        "chg": -2.03
-      },
-      {
-        "symbol": "link",
-        "name": "Chainlink",
-        "price": 9.1,
-        "chg": -1.0
-      },
-      {
-        "symbol": "eursafo",
-        "name": "Spiko Amundi Overnight Swap Fund (EUR)",
-        "price": 1.11,
-        "chg": -0.43
-      },
-      {
-        "symbol": "trx",
-        "name": "TRON",
-        "price": 0.29717,
-        "chg": -0.25
-      }
-    ],
-    "gainers_7d": [
-      {
-        "symbol": "ltc",
-        "name": "Litecoin",
-        "price": 43.3,
-        "chg": 7.23
-      },
-      {
-        "symbol": "bch",
-        "name": "Bitcoin Cash",
-        "price": 210.36,
-        "chg": 5.38
+        "symbol": "near",
+        "name": "NEAR Protocol",
+        "price": 3.15,
+        "chg": 6.96
       },
       {
         "symbol": "doge",
         "name": "Dogecoin",
-        "price": 0.058197,
-        "chg": 5.3
+        "price": 0.059675,
+        "chg": 4.46
+      },
+      {
+        "symbol": "uni",
+        "name": "Uniswap",
+        "price": 4.81,
+        "chg": 4.43
+      }
+    ],
+    "losers_24h": [
+      {
+        "symbol": "rain",
+        "name": "Rain",
+        "price": 0.00255452,
+        "chg": -11.5
+      },
+      {
+        "symbol": "m",
+        "name": "MemeCore",
+        "price": 0.723261,
+        "chg": -5.93
+      },
+      {
+        "symbol": "xmr",
+        "name": "Monero",
+        "price": 391.53,
+        "chg": -4.4
+      },
+      {
+        "symbol": "trx",
+        "name": "TRON",
+        "price": 0.287191,
+        "chg": -3.52
+      },
+      {
+        "symbol": "paxg",
+        "name": "PAX Gold",
+        "price": 3588.4,
+        "chg": -1.75
+      }
+    ],
+    "gainers_7d": [
+      {
+        "symbol": "btw",
+        "name": "Bitway",
+        "price": 2.04,
+        "chg": 186.68
+      },
+      {
+        "symbol": "zec",
+        "name": "Zcash",
+        "price": 831.82,
+        "chg": 6.32
+      },
+      {
+        "symbol": "bch",
+        "name": "Bitcoin Cash",
+        "price": 213.09,
+        "chg": 5.26
+      },
+      {
+        "symbol": "ltc",
+        "name": "Litecoin",
+        "price": 43.77,
+        "chg": 5.21
       },
       {
         "symbol": "hype",
         "name": "Hyperliquid",
-        "price": 65.56,
-        "chg": 4.17
-      },
-      {
-        "symbol": "okb",
-        "name": "OKB",
-        "price": 85.38,
-        "chg": 2.81
+        "price": 67.58,
+        "chg": 5.06
       }
     ],
     "losers_7d": [
       {
         "symbol": "xmr",
         "name": "Monero",
-        "price": 389.41,
-        "chg": -23.02
+        "price": 391.53,
+        "chg": -19.02
       },
       {
         "symbol": "rain",
         "name": "Rain",
-        "price": 0.00302849,
-        "chg": -17.49
+        "price": 0.00255452,
+        "chg": -18.19
       },
       {
         "symbol": "qnt",
         "name": "Quant",
-        "price": 135.95,
-        "chg": -10.46
+        "price": 139.73,
+        "chg": -10.1
       },
       {
-        "symbol": "cro",
-        "name": "Cronos",
-        "price": 0.03915604,
-        "chg": -4.13
+        "symbol": "m",
+        "name": "MemeCore",
+        "price": 0.723261,
+        "chg": -7.8
       },
       {
-        "symbol": "xlm",
-        "name": "Stellar",
-        "price": 0.123001,
-        "chg": -3.94
+        "symbol": "trx",
+        "name": "TRON",
+        "price": 0.287191,
+        "chg": -7.38
       }
     ],
     "gainers_30d": [
       {
-        "symbol": "figr_heloc",
-        "name": "Figure Heloc",
-        "price": 1.056,
-        "chg": 2.52
+        "symbol": "btw",
+        "name": "Bitway",
+        "price": 2.04,
+        "chg": 94.36
       },
       {
         "symbol": "usdf",
         "name": "Falcon USD",
-        "price": 0.995918,
-        "chg": 0.57
+        "price": 0.995704,
+        "chg": 0.42
       },
       {
         "symbol": "usyc",
@@ -369,46 +343,46 @@
       {
         "symbol": "u",
         "name": "United Stables",
-        "price": 0.999093,
-        "chg": -0.01
+        "price": 0.998973,
+        "chg": -0.06
       },
       {
         "symbol": "leo",
         "name": "LEO Token",
-        "price": 9.16,
-        "chg": -2.28
+        "price": 9.33,
+        "chg": -0.81
       }
     ],
     "losers_30d": [
       {
         "symbol": "rain",
         "name": "Rain",
-        "price": 0.00302849,
-        "chg": -57.29
-      },
-      {
-        "symbol": "zec",
-        "name": "Zcash",
-        "price": 767.81,
-        "chg": -39.15
+        "price": 0.00255452,
+        "chg": -58.53
       },
       {
         "symbol": "xmr",
         "name": "Monero",
-        "price": 389.41,
-        "chg": -34.77
+        "price": 391.53,
+        "chg": -35.61
+      },
+      {
+        "symbol": "zec",
+        "name": "Zcash",
+        "price": 831.82,
+        "chg": -34.21
       },
       {
         "symbol": "uni",
         "name": "Uniswap",
-        "price": 4.68,
-        "chg": -32.91
+        "price": 4.81,
+        "chg": -32.63
       },
       {
         "symbol": "qnt",
         "name": "Quant",
-        "price": 135.95,
-        "chg": -31.14
+        "price": 139.73,
+        "chg": -30.37
       }
     ]
   }
