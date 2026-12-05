@@ -1,217 +1,167 @@
 {
-  "timestamp": "2026-12-04 19:08",
+  "timestamp": "2026-12-05 01:50",
   "usd_sell": 299500,
   "usd_buy": 299300,
   "gold_18k": 26236206,
-  "btc_usd": 49141.14,
-  "fear_greed": 6,
-  "btc_dominance": 54.4,
-  "market_cap": 1810000000000.0,
-  "market_volume": 160000000000.0,
-  "market_change": -6.79,
+  "btc_usd": 43825.15,
+  "fear_greed": 9,
+  "btc_dominance": 53.3,
+  "market_cap": 1650000000000.0,
+  "market_volume": 200000000000.0,
+  "market_change": -16.14,
   "top10": [
     {
       "symbol": "btc",
-      "price": 49160,
-      "change_24h": -5.3454,
-      "market_cap": 989111539819
-    },
-    {
-      "symbol": "eth",
-      "price": 1546.92,
-      "change_24h": -2.28926,
-      "market_cap": 189042728361
+      "price": 43645,
+      "change_24h": -17.11095,
+      "market_cap": 877440281082
     },
     {
       "symbol": "usdt",
-      "price": 0.99887,
-      "change_24h": 0.00124,
-      "market_cap": 172485895932
+      "price": 0.998874,
+      "change_24h": 0.0306,
+      "market_cap": 172489440965
+    },
+    {
+      "symbol": "eth",
+      "price": 1368.04,
+      "change_24h": -14.67877,
+      "market_cap": 167186780021
     },
     {
       "symbol": "usdc",
-      "price": 0.999261,
-      "change_24h": -0.00099,
-      "market_cap": 68257230256
+      "price": 0.99949,
+      "change_24h": 0.04618,
+      "market_cap": 68309063475
     },
     {
       "symbol": "bnb",
-      "price": 482.96,
-      "change_24h": -5.37957,
-      "market_cap": 63497075055
+      "price": 423.35,
+      "change_24h": -18.74154,
+      "market_cap": 55636897149
     },
     {
       "symbol": "xrp",
-      "price": 0.779107,
-      "change_24h": -7.8419,
-      "market_cap": 49494237723
+      "price": 0.712652,
+      "change_24h": -17.02145,
+      "market_cap": 45220411769
     },
     {
       "symbol": "sol",
-      "price": 62.37,
-      "change_24h": -7.71188,
-      "market_cap": 36968678023
+      "price": 55.39,
+      "change_24h": -19.77909,
+      "market_cap": 32788927196
     },
     {
       "symbol": "figr_heloc",
-      "price": 1.036,
-      "change_24h": -1.23773,
-      "market_cap": 28672529447
+      "price": 1.042,
+      "change_24h": 0.49218,
+      "market_cap": 28833382443
     },
     {
       "symbol": "trx",
-      "price": 0.273961,
-      "change_24h": -2.88135,
-      "market_cap": 26059365668
+      "price": 0.264955,
+      "change_24h": -6.07865,
+      "market_cap": 25187743190
     },
     {
       "symbol": "zec",
-      "price": 942.34,
-      "change_24h": 0.62231,
-      "market_cap": 16074802140
+      "price": 826.65,
+      "change_24h": -14.12824,
+      "market_cap": 14130665184
     }
   ],
   "signal": {
-    "score": 5,
+    "score": -15,
     "label": "🟡 سیگنال صبر",
     "factors": [
       {
-        "text": "ترس شدید (6/100)",
+        "text": "ترس شدید (9/100)",
         "tone": "neutral"
       },
       {
-        "text": "BTC -17.8% در 7 روز",
+        "text": "BTC -27.4% در 7 روز",
         "tone": "neutral"
       },
       {
-        "text": "BTC -5.1% در ۲۴ ساعت",
+        "text": "BTC -17.4% در ۲۴ ساعت",
         "tone": "neutral"
       },
       {
-        "text": "فعالیت نهنگ‌ها: آرام؛ 2 تراکنش بزرگ",
+        "text": "فعالیت نهنگ‌ها: آرام؛ 1 تراکنش بزرگ",
         "tone": "neutral"
       },
       {
-        "text": "اشباع فروش (22) — فرصت خرید",
+        "text": "اشباع فروش (12) — فرصت خرید",
+        "tone": "bearish"
+      },
+      {
+        "text": "سه کلاغ سیاه (Three Black Crows) — نشانه نزول",
         "tone": "bearish"
       }
     ],
-    "confidence": 52,
-    "updated": "2026-12-04 19:08"
+    "confidence": 57,
+    "updated": "2026-12-05 01:50"
   },
   "whales": {
     "unconfirmed": {
-      "score": 12,
+      "score": 6,
       "level": "کم",
-      "count": 2,
-      "total_btc": 225.16,
+      "count": 1,
+      "total_btc": 100.76,
       "mega_whales": 0,
       "large_whales": 0,
-      "medium_whales": 2,
+      "medium_whales": 1,
       "top": [
         {
-          "btc": 114.66,
+          "btc": 100.76,
           "tier": "متوسط",
-          "fee": 5.076e-05,
-          "inputs": 1,
-          "outputs": 11,
-          "direction": "unknown"
-        },
-        {
-          "btc": 110.5,
-          "tier": "متوسط",
-          "fee": 3.192e-05,
-          "inputs": 1,
-          "outputs": 3,
+          "fee": 3.339e-05,
+          "inputs": 2,
+          "outputs": 2,
           "direction": "unknown"
         }
       ]
     }
   },
-  "news_investing": [
-    {
-      "title": "Oracle، Avago در میان سهامداران ارزش بازار در روز جمعه",
-      "date": "2026-12-04 19:01",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Toll Brothers، Oil-Dri Corp، و غیره قرار است روز جمعه درآمد خود را گزارش کنند",
-      "date": "2026-12-04 19:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "مازاد تجاری برزیل 33 درصد افزایش می یابد زیرا قیمت های بالاتر نفت باعث افزایش صادرات شده است",
-      "date": "2026-12-04 18:49",
-      "source": "Investing.com"
-    },
-    {
-      "title": "پس از گزارشی که دارندگان اوراق قرضه در بحبوحه فروش بدهی مشاوران استخدام کردند، شرکت کارل ایکان به پایین ترین سطح خود رسید",
-      "date": "2026-12-04 18:48",
-      "source": "Investing.com"
-    },
-    {
-      "title": "ایالات متحده در ماه نوامبر از دست دادن شغل غافلگیرکننده ای متحمل شد، اما بازار کار متلاشی نشد",
-      "date": "2026-12-04 18:48",
-      "source": "Investing.com"
-    }
-  ],
+  "news_investing": [],
   "news_bloomberg": [
+    {
+      "title": "بیت‌کوین به دلیل ترس از رمزگذاری مبتنی بر هوش مصنوعی به زیر 42000 دلار سقوط کرد",
+      "date": "Fri, 04 Dec 2026",
+      "source": "Bloomberg"
+    },
     {
       "title": "سقوط سهام به دلیل نگرانی های فنی، داده های ضعیف حقوق و دستمزد: بسته بندی بازارها",
       "date": "Thu, 03 Dec 2026",
       "source": "Bloomberg"
     },
     {
-      "title": "بیت‌کوین به دلیل ترس از رمزگذاری مبتنی بر هوش مصنوعی به زیر 50000 دلار سقوط کرد",
+      "title": "سقوط بیت‌کوین وام 200 میلیون دلاری رسانه ترامپ را در کانون توجه قرار داد",
       "date": "Fri, 04 Dec 2026",
       "source": "Bloomberg"
     },
     {
-      "title": "مس به دلیل اختلال هوش مصنوعی عقب نشینی می کند، داده های شغلی ضعیف ایالات متحده به بازارها رسیده است",
+      "title": "ترامپ در اقدامی برای فروش نفتکش توقیف شده در تحریم ها شکست خورد",
       "date": "Fri, 04 Dec 2026",
       "source": "Bloomberg"
     },
     {
-      "title": "رکورد FTSE 100 با افزایش عملکرد بازار دفاعی",
+      "title": "صندوق های تامینی شرط های نفتی صعودی را با سریع ترین سرعت در چهار ماه اخیر اضافه می کنند",
       "date": "Fri, 04 Dec 2026",
       "source": "Bloomberg"
     },
     {
-      "title": "سود طلا در حالی که معامله گران مسیر نرخ فدرال رزرو را پس از داده های شغلی ضعیف بررسی می کنند",
-      "date": "Thu, 03 Dec 2026",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "دارندگان اوراق قرضه Icahn در میان فروپاشی بدهی، به مشاوران برای جمع شدن ضربه می زنند",
+      "title": "Tengler می گوید: شما می خواهید در این بازار خریدار باشید",
       "date": "Fri, 04 Dec 2026",
       "source": "Bloomberg"
     }
   ],
   "news": [
     {
-      "title": "Oracle، Avago در میان سهامداران ارزش بازار در روز جمعه",
-      "date": "2026-12-04 19:01",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Toll Brothers، Oil-Dri Corp، و غیره قرار است روز جمعه درآمد خود را گزارش کنند",
-      "date": "2026-12-04 19:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "مازاد تجاری برزیل 33 درصد افزایش می یابد زیرا قیمت های بالاتر نفت باعث افزایش صادرات شده است",
-      "date": "2026-12-04 18:49",
-      "source": "Investing.com"
-    },
-    {
-      "title": "پس از گزارشی که دارندگان اوراق قرضه در بحبوحه فروش بدهی مشاوران استخدام کردند، شرکت کارل ایکان به پایین ترین سطح خود رسید",
-      "date": "2026-12-04 18:48",
-      "source": "Investing.com"
-    },
-    {
-      "title": "ایالات متحده در ماه نوامبر از دست دادن شغل غافلگیرکننده ای متحمل شد، اما بازار کار متلاشی نشد",
-      "date": "2026-12-04 18:48",
-      "source": "Investing.com"
+      "title": "بیت‌کوین به دلیل ترس از رمزگذاری مبتنی بر هوش مصنوعی به زیر 42000 دلار سقوط کرد",
+      "date": "Fri, 04 Dec 2026",
+      "source": "Bloomberg"
     },
     {
       "title": "سقوط سهام به دلیل نگرانی های فنی، داده های ضعیف حقوق و دستمزد: بسته بندی بازارها",
@@ -219,173 +169,168 @@
       "source": "Bloomberg"
     },
     {
-      "title": "بیت‌کوین به دلیل ترس از رمزگذاری مبتنی بر هوش مصنوعی به زیر 50000 دلار سقوط کرد",
+      "title": "سقوط بیت‌کوین وام 200 میلیون دلاری رسانه ترامپ را در کانون توجه قرار داد",
       "date": "Fri, 04 Dec 2026",
       "source": "Bloomberg"
     },
     {
-      "title": "مس به دلیل اختلال هوش مصنوعی عقب نشینی می کند، داده های شغلی ضعیف ایالات متحده به بازارها رسیده است",
+      "title": "ترامپ در اقدامی برای فروش نفتکش توقیف شده در تحریم ها شکست خورد",
       "date": "Fri, 04 Dec 2026",
       "source": "Bloomberg"
     },
     {
-      "title": "رکورد FTSE 100 با افزایش عملکرد بازار دفاعی",
+      "title": "صندوق های تامینی شرط های نفتی صعودی را با سریع ترین سرعت در چهار ماه اخیر اضافه می کنند",
       "date": "Fri, 04 Dec 2026",
       "source": "Bloomberg"
     },
     {
-      "title": "سود طلا در حالی که معامله گران مسیر نرخ فدرال رزرو را پس از داده های شغلی ضعیف بررسی می کنند",
-      "date": "Thu, 03 Dec 2026",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "دارندگان اوراق قرضه Icahn در میان فروپاشی بدهی، به مشاوران برای جمع شدن ضربه می زنند",
+      "title": "Tengler می گوید: شما می خواهید در این بازار خریدار باشید",
       "date": "Fri, 04 Dec 2026",
       "source": "Bloomberg"
     }
   ],
   "trends": {
-    "updated": "2026-12-04 19:08",
+    "updated": "2026-12-05 01:50",
     "gainers_24h": [
       {
         "symbol": "btw",
         "name": "Bitway",
-        "price": 2.79,
-        "chg": 16.34
+        "price": 2.98,
+        "chg": 30.44
       },
       {
-        "symbol": "leo",
-        "name": "LEO Token",
-        "price": 9.18,
-        "chg": 1.05
-      },
-      {
-        "symbol": "zec",
-        "name": "Zcash",
-        "price": 942.34,
-        "chg": 0.62
+        "symbol": "paxg",
+        "name": "PAX Gold",
+        "price": 3764.52,
+        "chg": 1.45
       },
       {
         "symbol": "xaut",
         "name": "Tether Gold",
-        "price": 3746.68,
-        "chg": 0.22
+        "price": 3758.43,
+        "chg": 1.31
+      },
+      {
+        "symbol": "figr_heloc",
+        "name": "Figure Heloc",
+        "price": 1.042,
+        "chg": 0.49
       },
       {
         "symbol": "eursafo",
         "name": "Spiko Amundi Overnight Swap Fund (EUR)",
         "price": 1.1,
-        "chg": 0.16
+        "chg": 0.19
       }
     ],
     "losers_24h": [
       {
         "symbol": "xmr",
         "name": "Monero",
-        "price": 317.43,
-        "chg": -10.09
+        "price": 275.3,
+        "chg": -22.38
+      },
+      {
+        "symbol": "doge",
+        "name": "Dogecoin",
+        "price": 0.04479339,
+        "chg": -21.58
+      },
+      {
+        "symbol": "near",
+        "name": "NEAR Protocol",
+        "price": 2.73,
+        "chg": -21.41
+      },
+      {
+        "symbol": "tao",
+        "name": "Bittensor",
+        "price": 138.93,
+        "chg": -21.3
       },
       {
         "symbol": "gram",
         "name": "Gram (prev. Toncoin)",
-        "price": 0.793545,
-        "chg": -8.69
-      },
-      {
-        "symbol": "uni",
-        "name": "Uniswap",
-        "price": 4.1,
-        "chg": -8.3
-      },
-      {
-        "symbol": "xrp",
-        "name": "XRP",
-        "price": 0.779107,
-        "chg": -7.84
-      },
-      {
-        "symbol": "sol",
-        "name": "Solana",
-        "price": 62.37,
-        "chg": -7.71
+        "price": 0.678881,
+        "chg": -20.78
       }
     ],
     "gainers_7d": [
       {
         "symbol": "btw",
         "name": "Bitway",
-        "price": 2.79,
-        "chg": 150.78
+        "price": 2.98,
+        "chg": 152.34
       },
       {
         "symbol": "zec",
         "name": "Zcash",
-        "price": 942.34,
-        "chg": 25.03
-      },
-      {
-        "symbol": "near",
-        "name": "NEAR Protocol",
-        "price": 3.16,
-        "chg": 3.45
+        "price": 826.65,
+        "chg": 20.29
       },
       {
         "symbol": "figr_heloc",
         "name": "Figure Heloc",
-        "price": 1.036,
-        "chg": 3.3
+        "price": 1.042,
+        "chg": 3.63
+      },
+      {
+        "symbol": "paxg",
+        "name": "PAX Gold",
+        "price": 3764.52,
+        "chg": 2.97
       },
       {
         "symbol": "xaut",
         "name": "Tether Gold",
-        "price": 3746.68,
-        "chg": 2.89
+        "price": 3758.43,
+        "chg": 2.79
       }
     ],
     "losers_7d": [
       {
         "symbol": "xmr",
         "name": "Monero",
-        "price": 317.43,
-        "chg": -21.29
+        "price": 275.3,
+        "chg": -31.15
       },
       {
         "symbol": "gram",
         "name": "Gram (prev. Toncoin)",
-        "price": 0.793545,
-        "chg": -19.85
+        "price": 0.678881,
+        "chg": -30.37
       },
       {
         "symbol": "btc",
         "name": "Bitcoin",
-        "price": 49160,
-        "chg": -17.96
+        "price": 43645,
+        "chg": -26.28
       },
       {
-        "symbol": "xrp",
-        "name": "XRP",
-        "price": 0.779107,
-        "chg": -17.8
+        "symbol": "ltc",
+        "name": "Litecoin",
+        "price": 33.16,
+        "chg": -26.08
       },
       {
-        "symbol": "wbt",
-        "name": "WhiteBIT Coin",
-        "price": 50.92,
-        "chg": -15.63
+        "symbol": "tao",
+        "name": "Bittensor",
+        "price": 138.93,
+        "chg": -24.53
       }
     ],
     "gainers_30d": [
       {
         "symbol": "btw",
         "name": "Bitway",
-        "price": 2.79,
-        "chg": 166.52
+        "price": 2.98,
+        "chg": 190.46
       },
       {
         "symbol": "figr_heloc",
         "name": "Figure Heloc",
-        "price": 1.036,
-        "chg": 0.65
+        "price": 1.042,
+        "chg": 1.21
       },
       {
         "symbol": "usyc",
@@ -396,46 +341,46 @@
       {
         "symbol": "usdf",
         "name": "Falcon USD",
-        "price": 0.995563,
-        "chg": 0.29
+        "price": 0.995471,
+        "chg": 0.26
       },
       {
-        "symbol": "ousd",
-        "name": "Open USD",
-        "price": 0.999781,
-        "chg": 0.01
+        "symbol": "u",
+        "name": "United Stables",
+        "price": 0.998629,
+        "chg": -0.04
       }
     ],
     "losers_30d": [
       {
         "symbol": "xmr",
         "name": "Monero",
-        "price": 317.43,
-        "chg": -49.84
+        "price": 275.3,
+        "chg": -56.15
       },
       {
         "symbol": "uni",
         "name": "Uniswap",
-        "price": 4.1,
-        "chg": -46.65
-      },
-      {
-        "symbol": "xrp",
-        "name": "XRP",
-        "price": 0.779107,
-        "chg": -40.56
+        "price": 3.64,
+        "chg": -52.08
       },
       {
         "symbol": "btc",
         "name": "Bitcoin",
-        "price": 49160,
-        "chg": -38.95
+        "price": 43645,
+        "chg": -45.13
+      },
+      {
+        "symbol": "xrp",
+        "name": "XRP",
+        "price": 0.712652,
+        "chg": -44.37
       },
       {
         "symbol": "qnt",
         "name": "Quant",
-        "price": 127.44,
-        "chg": -37.98
+        "price": 112.98,
+        "chg": -43.38
       }
     ]
   }
