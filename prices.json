@@ -1,130 +1,123 @@
 {
-  "timestamp": "2026-12-06 01:42",
-  "usd_sell": 295400,
-  "usd_buy": 295200,
-  "gold_18k": 25947643,
-  "btc_usd": 43465.07,
+  "timestamp": "2026-12-06 10:26",
+  "usd_sell": 295500,
+  "usd_buy": 295300,
+  "gold_18k": 25938408,
+  "btc_usd": 44994.66,
   "fear_greed": 8,
-  "btc_dominance": 52.9,
-  "market_cap": 1650000000000.0,
-  "market_volume": 180000000000.0,
-  "market_change": -3.49,
+  "btc_dominance": 54.2,
+  "market_cap": 1670000000000.0,
+  "market_volume": 160000000000.0,
+  "market_change": -3.52,
   "top10": [
     {
       "symbol": "btc",
-      "price": 43454,
-      "change_24h": -0.76631,
-      "market_cap": 874292773449
-    },
-    {
-      "symbol": "usdt",
-      "price": 0.999171,
-      "change_24h": 0.02695,
-      "market_cap": 172534895171
+      "price": 44862,
+      "change_24h": 0.76932,
+      "market_cap": 902628104156
     },
     {
       "symbol": "eth",
-      "price": 1348.58,
-      "change_24h": -1.77897,
-      "market_cap": 164901177932
+      "price": 1411.23,
+      "change_24h": 0.28719,
+      "market_cap": 172563860924
+    },
+    {
+      "symbol": "usdt",
+      "price": 0.999207,
+      "change_24h": 0.03268,
+      "market_cap": 172541060546
     },
     {
       "symbol": "usdc",
-      "price": 0.999595,
-      "change_24h": 0.01067,
-      "market_cap": 68801947889
+      "price": 0.999606,
+      "change_24h": 0.01889,
+      "market_cap": 68680240656
     },
     {
       "symbol": "bnb",
-      "price": 432.18,
-      "change_24h": 2.16708,
-      "market_cap": 56835616227
+      "price": 443.31,
+      "change_24h": 0.31745,
+      "market_cap": 58299291909
     },
     {
       "symbol": "xrp",
-      "price": 0.743731,
-      "change_24h": 4.44216,
-      "market_cap": 47239266732
+      "price": 0.747245,
+      "change_24h": -1.20895,
+      "market_cap": 47462479348
     },
     {
       "symbol": "sol",
-      "price": 58.26,
-      "change_24h": 4.96186,
-      "market_cap": 34551544685
+      "price": 59.89,
+      "change_24h": 5.05173,
+      "market_cap": 35519526142
     },
     {
       "symbol": "figr_heloc",
       "price": 1.065,
-      "change_24h": 2.19551,
-      "market_cap": 29525998526
+      "change_24h": null,
+      "market_cap": 29526067270
     },
     {
       "symbol": "trx",
-      "price": 0.255798,
-      "change_24h": -3.40215,
-      "market_cap": 24319532619
+      "price": 0.258953,
+      "change_24h": -0.23314,
+      "market_cap": 24619510825
     },
     {
-      "symbol": "zec",
-      "price": 827.4,
-      "change_24h": 0.07527,
-      "market_cap": 14131875981
+      "symbol": "hype",
+      "price": 61.65,
+      "change_24h": 6.78006,
+      "market_cap": 14647611057
     }
   ],
   "signal": {
-    "score": 40,
-    "label": "🟢 سیگنال خرید",
+    "score": 20,
+    "label": "🟡 سیگنال صبر",
     "factors": [
       {
         "text": "ترس شدید (8/100)",
         "tone": "neutral"
       },
       {
-        "text": "BTC -26.6% در 7 روز",
+        "text": "BTC -23.2% در 7 روز",
         "tone": "neutral"
       },
       {
-        "text": "BTC -1.3% در ۲۴ ساعت",
+        "text": "BTC +1.3% در ۲۴ ساعت",
         "tone": "neutral"
       },
       {
-        "text": "فعالیت نهنگ‌ها: آرام؛ 1 تراکنش بزرگ",
+        "text": "فعالیت نهنگ‌ها: آرام؛ 0 تراکنش بزرگ",
         "tone": "neutral"
       },
       {
-        "text": "اشباع فروش (9) — فرصت خرید",
+        "text": "اشباع فروش (15) — فرصت خرید",
         "tone": "bearish"
-      },
-      {
-        "text": "سه سرباز سفید (Three White Soldiers) — نشانه صعود",
-        "tone": "bullish"
       }
     ],
-    "confidence": 70,
-    "updated": "2026-12-06 01:42"
+    "confidence": 60,
+    "updated": "2026-12-06 10:26"
   },
   "whales": {
     "unconfirmed": {
-      "score": 6,
+      "score": 0,
       "level": "کم",
-      "count": 1,
-      "total_btc": 120.52,
+      "count": 0,
+      "total_btc": 0,
       "mega_whales": 0,
       "large_whales": 0,
-      "medium_whales": 1,
-      "top": [
-        {
-          "btc": 120.52,
-          "tier": "متوسط",
-          "fee": 4.44e-05,
-          "inputs": 1,
-          "outputs": 7,
-          "direction": "unknown"
-        }
-      ]
+      "medium_whales": 0,
+      "top": []
     }
   },
-  "news_investing": [],
+  "news_investing": [
+    {
+      "title": "بیت‌کوین نزدیک به 44 هزار دلار است زیرا بازنگری امنیتی و افزایش ضرر بازار را تحت کنترل خود درآورده است",
+      "date": "2026-12-06 07:55",
+      "source": "Investing.com"
+    }
+  ],
   "news_bloomberg": [
     {
       "title": "رئیس سیا می گوید ایران تا پایان سال تمام درآمدهای نفتی خود را از دست می دهد",
@@ -139,6 +132,11 @@
   ],
   "news": [
     {
+      "title": "بیت‌کوین نزدیک به 44 هزار دلار است زیرا بازنگری امنیتی و افزایش ضرر بازار را تحت کنترل خود درآورده است",
+      "date": "2026-12-06 07:55",
+      "source": "Investing.com"
+    },
+    {
       "title": "رئیس سیا می گوید ایران تا پایان سال تمام درآمدهای نفتی خود را از دست می دهد",
       "date": "Sun, 06 Dec 2026",
       "source": "Bloomberg"
@@ -150,147 +148,147 @@
     }
   ],
   "trends": {
-    "updated": "2026-12-06 01:42",
+    "updated": "2026-12-06 10:26",
     "gainers_24h": [
+      {
+        "symbol": "pepe",
+        "name": "Pepe",
+        "price": 3.2e-06,
+        "chg": 14.15
+      },
       {
         "symbol": "hbar",
         "name": "Hedera",
-        "price": 0.051157,
-        "chg": 19.64
+        "price": 0.04907068,
+        "chg": 9.68
       },
       {
         "symbol": "gram",
         "name": "Gram (prev. Toncoin)",
-        "price": 0.777831,
-        "chg": 13.65
+        "price": 0.787832,
+        "chg": 9.42
       },
       {
         "symbol": "xlm",
         "name": "Stellar",
-        "price": 0.115048,
-        "chg": 12.56
+        "price": 0.115878,
+        "chg": 8.26
       },
       {
-        "symbol": "cc",
-        "name": "Canton",
-        "price": 0.070439,
-        "chg": 12.32
-      },
-      {
-        "symbol": "ada",
-        "name": "Cardano",
-        "price": 0.122651,
-        "chg": 5.46
+        "symbol": "xmr",
+        "name": "Monero",
+        "price": 285.93,
+        "chg": 8.21
       }
     ],
     "losers_24h": [
       {
         "symbol": "btw",
         "name": "Bitway",
-        "price": 2.61,
-        "chg": -11.85
-      },
-      {
-        "symbol": "xmr",
-        "name": "Monero",
-        "price": 252.68,
-        "chg": -8.19
-      },
-      {
-        "symbol": "bch",
-        "name": "Bitcoin Cash",
-        "price": 159.76,
-        "chg": -3.78
-      },
-      {
-        "symbol": "trx",
-        "name": "TRON",
-        "price": 0.255798,
-        "chg": -3.4
+        "price": 2.72,
+        "chg": -15.27
       },
       {
         "symbol": "ltc",
         "name": "Litecoin",
-        "price": 32.39,
-        "chg": -2.48
+        "price": 33.06,
+        "chg": -2.6
+      },
+      {
+        "symbol": "qnt",
+        "name": "Quant",
+        "price": 113.41,
+        "chg": -1.6
+      },
+      {
+        "symbol": "xrp",
+        "name": "XRP",
+        "price": 0.747245,
+        "chg": -1.21
+      },
+      {
+        "symbol": "link",
+        "name": "Chainlink",
+        "price": 7.46,
+        "chg": -0.84
       }
     ],
     "gainers_7d": [
       {
         "symbol": "btw",
         "name": "Bitway",
-        "price": 2.61,
-        "chg": 103.18
+        "price": 2.72,
+        "chg": 116.02
       },
       {
         "symbol": "zec",
         "name": "Zcash",
-        "price": 827.4,
-        "chg": 14.55
+        "price": 805.99,
+        "chg": 15.28
       },
       {
         "symbol": "paxg",
         "name": "PAX Gold",
-        "price": 3750.45,
-        "chg": 2.78
+        "price": 3757.15,
+        "chg": 3.1
       },
       {
         "symbol": "xaut",
         "name": "Tether Gold",
-        "price": 3748.24,
-        "chg": 2.67
+        "price": 3752.99,
+        "chg": 3.02
       },
       {
-        "symbol": "hbar",
-        "name": "Hedera",
-        "price": 0.051157,
-        "chg": 1.38
+        "symbol": "figr_heloc",
+        "name": "Figure Heloc",
+        "price": 1.065,
+        "chg": 0.21
       }
     ],
     "losers_7d": [
       {
         "symbol": "xmr",
         "name": "Monero",
-        "price": 252.68,
-        "chg": -42.21
+        "price": 285.93,
+        "chg": -31.57
       },
       {
         "symbol": "btc",
         "name": "Bitcoin",
-        "price": 43454,
-        "chg": -27.32
+        "price": 44862,
+        "chg": -24.1
       },
       {
         "symbol": "ltc",
         "name": "Litecoin",
-        "price": 32.39,
-        "chg": -26.28
+        "price": 33.06,
+        "chg": -23.57
       },
       {
         "symbol": "wbt",
         "name": "WhiteBIT Coin",
-        "price": 45.13,
-        "chg": -25.03
+        "price": 46.8,
+        "chg": -21.27
       },
       {
-        "symbol": "bch",
-        "name": "Bitcoin Cash",
-        "price": 159.76,
-        "chg": -24.94
+        "symbol": "link",
+        "name": "Chainlink",
+        "price": 7.46,
+        "chg": -19.47
       }
     ],
     "gainers_30d": [
       {
         "symbol": "btw",
         "name": "Bitway",
-        "price": 2.61,
-        "chg": 131.98
+        "price": 2.72,
+        "chg": 156.37
       },
       {
         "symbol": "figr_heloc",
         "name": "Figure Heloc",
         "price": 1.065,
-        "chg": 3.1
+        "chg": 2.85
       },
       {
         "symbol": "usyc",
@@ -301,46 +299,46 @@
       {
         "symbol": "usdf",
         "name": "Falcon USD",
-        "price": 0.995718,
-        "chg": 0.13
+        "price": 0.995737,
+        "chg": 0.15
       },
       {
         "symbol": "ousd",
         "name": "Open USD",
-        "price": 1.0,
-        "chg": 0.1
+        "price": 0.998926,
+        "chg": 0.04
       }
     ],
     "losers_30d": [
       {
         "symbol": "xmr",
         "name": "Monero",
-        "price": 252.68,
-        "chg": -59.52
+        "price": 285.93,
+        "chg": -53.77
       },
       {
         "symbol": "uni",
         "name": "Uniswap",
-        "price": 3.78,
-        "chg": -44.83
+        "price": 3.9,
+        "chg": -44.25
       },
       {
         "symbol": "btc",
         "name": "Bitcoin",
-        "price": 43454,
-        "chg": -43.26
-      },
-      {
-        "symbol": "bch",
-        "name": "Bitcoin Cash",
-        "price": 159.76,
-        "chg": -41.69
+        "price": 44862,
+        "chg": -41.07
       },
       {
         "symbol": "qnt",
         "name": "Quant",
-        "price": 112.15,
-        "chg": -40.68
+        "price": 113.41,
+        "chg": -39.61
+      },
+      {
+        "symbol": "xrp",
+        "name": "XRP",
+        "price": 0.747245,
+        "chg": -37.08
       }
     ]
   }
