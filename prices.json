@@ -1,78 +1,78 @@
 {
-  "timestamp": "2026-12-14 00:57",
-  "usd_sell": 292000,
-  "usd_buy": 291800,
-  "gold_18k": 25358973,
-  "btc_usd": 47735.55,
+  "timestamp": "2026-12-14 15:41",
+  "usd_sell": 286500,
+  "usd_buy": 286300,
+  "gold_18k": 24816473,
+  "btc_usd": 46997.94,
   "fear_greed": 6,
-  "btc_dominance": 55.2,
-  "market_cap": 1740000000000.0,
-  "market_volume": 40000000000.0,
-  "market_change": -3.95,
+  "btc_dominance": 54.1,
+  "market_cap": 1760000000000.0,
+  "market_volume": 50000000000.0,
+  "market_change": -2.26,
   "top10": [
     {
       "symbol": "btc",
-      "price": 47733,
-      "change_24h": 0.01091,
-      "market_cap": 960529703734
+      "price": 47024,
+      "change_24h": -1.77875,
+      "market_cap": 946332768674
     },
     {
       "symbol": "eth",
-      "price": 1476.82,
-      "change_24h": 0.91421,
-      "market_cap": 180589314676
+      "price": 1461.87,
+      "change_24h": -1.41177,
+      "market_cap": 178790404963
     },
     {
       "symbol": "usdt",
-      "price": 0.999657,
-      "change_24h": -0.0074,
-      "market_cap": 171834543980
+      "price": 0.999574,
+      "change_24h": 0.00274,
+      "market_cap": 171820005540
     },
     {
       "symbol": "usdc",
-      "price": 0.999738,
-      "change_24h": -0.01419,
-      "market_cap": 69684239346
+      "price": 0.999776,
+      "change_24h": 0.00254,
+      "market_cap": 69614985720
     },
     {
       "symbol": "bnb",
-      "price": 450.66,
-      "change_24h": -0.15477,
-      "market_cap": 59262559244
+      "price": 447.31,
+      "change_24h": -0.96665,
+      "market_cap": 58825643944
     },
     {
       "symbol": "xrp",
-      "price": 0.788575,
-      "change_24h": 0.97522,
-      "market_cap": 50269080326
+      "price": 0.774676,
+      "change_24h": -0.95591,
+      "market_cap": 49382994089
     },
     {
       "symbol": "sol",
-      "price": 57.6,
-      "change_24h": 0.47796,
-      "market_cap": 34230544145
+      "price": 57.7,
+      "change_24h": 0.23142,
+      "market_cap": 34296556439
     },
     {
       "symbol": "figr_heloc",
-      "price": 1.063,
-      "change_24h": 0.31135,
-      "market_cap": 29820953303
+      "price": 1.038,
+      "change_24h": null,
+      "market_cap": 29125404439
     },
     {
       "symbol": "trx",
-      "price": 0.276375,
-      "change_24h": 1.33046,
-      "market_cap": 26280777784
+      "price": 0.278497,
+      "change_24h": 0.72614,
+      "market_cap": 26481767345
     },
     {
       "symbol": "hype",
-      "price": 61.43,
-      "change_24h": 2.95771,
-      "market_cap": 14591316627
+      "price": 62.37,
+      "change_24h": 1.65019,
+      "market_cap": 14815282455
     }
   ],
   "signal": {
-    "score": 25,
+    "score": 45,
     "label": "🟢 سیگنال خرید",
     "factors": [
       {
@@ -80,11 +80,11 @@
         "tone": "neutral"
       },
       {
-        "text": "روند بیتکوین: خنثی؛ +3.4% در ۷ روز",
+        "text": "روند بیتکوین: خنثی؛ -1.2% در ۷ روز",
         "tone": "neutral"
       },
       {
-        "text": "BTC +0.2% در ۲۴ ساعت",
+        "text": "BTC -1.9% در ۲۴ ساعت",
         "tone": "neutral"
       },
       {
@@ -92,16 +92,12 @@
         "tone": "neutral"
       },
       {
-        "text": "اشباع فروش (29) — فرصت خرید",
-        "tone": "bearish"
-      },
-      {
-        "text": "ستاره ثاقب (Shooting Star) — نشانه نزول",
+        "text": "اشباع فروش (28) — فرصت خرید",
         "tone": "bearish"
       }
     ],
-    "confidence": 62,
-    "updated": "2026-12-14 00:58"
+    "confidence": 72,
+    "updated": "2026-12-14 15:41"
   },
   "whales": {
     "unconfirmed": {
@@ -115,263 +111,314 @@
       "top": []
     }
   },
-  "news_investing": [],
+  "news_investing": [
+    {
+      "title": "سهام Under Armour به 4.21 دلار به پایین ترین حد در 52 هفته گذشته رسید",
+      "date": "2026-12-14 15:21",
+      "source": "Investing.com"
+    },
+    {
+      "title": "سهام Under Armour به 4.07 دلار به پایین ترین حد در 52 هفته گذشته رسید",
+      "date": "2026-12-14 15:16",
+      "source": "Investing.com"
+    },
+    {
+      "title": "دادگاه عالی ماساچوست کالشی را از اجازه دادن شرط بندی های ورزشی در بازار پیش بینی منع می کند",
+      "date": "2026-12-14 15:12",
+      "source": "Investing.com"
+    },
+    {
+      "title": "چشم انداز ذخایر انرژی 2027: سنجش خطرات مازاد نفت در برابر شوک های عرضه",
+      "date": "2026-12-14 15:11",
+      "source": "Investing.com"
+    },
+    {
+      "title": "بیت‌کوین به زیر 47 هزار دلار باز می گردد، زیرا نرخ ها، تزلزل های امنیتی همچنان ادامه دارد",
+      "date": "2026-12-14 15:07",
+      "source": "Investing.com"
+    }
+  ],
   "news_bloomberg": [
     {
-      "title": "فراخوان های «فروش آمریکا» جای خود را به هجوم جهانی به دلار می دهد",
-      "date": "Sun, 13 Dec 2026",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "آخرین اخبار و تحلیل بازار نفت در 14 دسامبر",
-      "date": "Sun, 13 Dec 2026",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "چالمرز استرالیا در مورد افزایش بازده اوراق قرضه جهانی",
+      "title": "آزمایش بزرگ بیت‌کوین وال استریت شکاف های خود را نشان می دهد",
       "date": "Mon, 14 Dec 2026",
       "source": "Bloomberg"
     },
     {
-      "title": "سهام آسیا با بازگشت فناوری افزایش یافت، نفت ضرر کرد: بازارها بسته شدند",
+      "title": "تورم هند، رکورد کسری تجاری، RBI را تحت فشار نگه می دارد",
+      "date": "Mon, 14 Dec 2026",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "بانک مرکزی قزاقستان سرعت فروش طلا را به عنوان پیش بینی بازگشت کاهش می دهد",
+      "date": "Mon, 14 Dec 2026",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "فناوری سهام را بالاتر می برد تا هفته شلوغ آغاز شود: بازارها بسته می شوند",
       "date": "Sun, 13 Dec 2026",
       "source": "Bloomberg"
     },
     {
-      "title": "CICC بهترین های مورگان استنلی، گلدمن را به عنوان فروشنده برتر HK می کند",
-      "date": "Sun, 13 Dec 2026",
+      "title": "عربستان سعودی می گوید تولید نفت خام در ماه گذشته 12 درصد کاهش یافته است",
+      "date": "Mon, 14 Dec 2026",
       "source": "Bloomberg"
     },
     {
-      "title": "عراق می‌گوید علیرغم بن‌بست سهمیه‌بندی نفت، همچنان عضو اوپک خواهد ماند",
+      "title": "آخرین اخبار و تحلیل بازار نفت در 14 دسامبر",
       "date": "Sun, 13 Dec 2026",
       "source": "Bloomberg"
     }
   ],
   "news": [
     {
-      "title": "فراخوان های «فروش آمریکا» جای خود را به هجوم جهانی به دلار می دهد",
+      "title": "سهام Under Armour به 4.21 دلار به پایین ترین حد در 52 هفته گذشته رسید",
+      "date": "2026-12-14 15:21",
+      "source": "Investing.com"
+    },
+    {
+      "title": "سهام Under Armour به 4.07 دلار به پایین ترین حد در 52 هفته گذشته رسید",
+      "date": "2026-12-14 15:16",
+      "source": "Investing.com"
+    },
+    {
+      "title": "دادگاه عالی ماساچوست کالشی را از اجازه دادن شرط بندی های ورزشی در بازار پیش بینی منع می کند",
+      "date": "2026-12-14 15:12",
+      "source": "Investing.com"
+    },
+    {
+      "title": "چشم انداز ذخایر انرژی 2027: سنجش خطرات مازاد نفت در برابر شوک های عرضه",
+      "date": "2026-12-14 15:11",
+      "source": "Investing.com"
+    },
+    {
+      "title": "بیت‌کوین به زیر 47 هزار دلار باز می گردد، زیرا نرخ ها، تزلزل های امنیتی همچنان ادامه دارد",
+      "date": "2026-12-14 15:07",
+      "source": "Investing.com"
+    },
+    {
+      "title": "آزمایش بزرگ بیت‌کوین وال استریت شکاف های خود را نشان می دهد",
+      "date": "Mon, 14 Dec 2026",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "تورم هند، رکورد کسری تجاری، RBI را تحت فشار نگه می دارد",
+      "date": "Mon, 14 Dec 2026",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "بانک مرکزی قزاقستان سرعت فروش طلا را به عنوان پیش بینی بازگشت کاهش می دهد",
+      "date": "Mon, 14 Dec 2026",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "فناوری سهام را بالاتر می برد تا هفته شلوغ آغاز شود: بازارها بسته می شوند",
       "date": "Sun, 13 Dec 2026",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "عربستان سعودی می گوید تولید نفت خام در ماه گذشته 12 درصد کاهش یافته است",
+      "date": "Mon, 14 Dec 2026",
       "source": "Bloomberg"
     },
     {
       "title": "آخرین اخبار و تحلیل بازار نفت در 14 دسامبر",
       "date": "Sun, 13 Dec 2026",
       "source": "Bloomberg"
-    },
-    {
-      "title": "چالمرز استرالیا در مورد افزایش بازده اوراق قرضه جهانی",
-      "date": "Mon, 14 Dec 2026",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "سهام آسیا با بازگشت فناوری افزایش یافت، نفت ضرر کرد: بازارها بسته شدند",
-      "date": "Sun, 13 Dec 2026",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "CICC بهترین های مورگان استنلی، گلدمن را به عنوان فروشنده برتر HK می کند",
-      "date": "Sun, 13 Dec 2026",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "عراق می‌گوید علیرغم بن‌بست سهمیه‌بندی نفت، همچنان عضو اوپک خواهد ماند",
-      "date": "Sun, 13 Dec 2026",
-      "source": "Bloomberg"
     }
   ],
   "trends": {
-    "updated": "2026-12-14 00:57",
+    "updated": "2026-12-14 15:41",
     "gainers_24h": [
       {
-        "symbol": "uni",
-        "name": "Uniswap",
-        "price": 3.97,
-        "chg": 3.81
+        "symbol": "cro",
+        "name": "Cronos",
+        "price": 0.03630837,
+        "chg": 11.01
       },
       {
-        "symbol": "xmr",
-        "name": "Monero",
-        "price": 359.61,
-        "chg": 3.46
+        "symbol": "tao",
+        "name": "Bittensor",
+        "price": 156.68,
+        "chg": 5.47
+      },
+      {
+        "symbol": "cc",
+        "name": "Canton",
+        "price": 0.071801,
+        "chg": 2.33
       },
       {
         "symbol": "hype",
         "name": "Hyperliquid",
-        "price": 61.43,
-        "chg": 2.96
+        "price": 62.37,
+        "chg": 1.65
       },
       {
-        "symbol": "leo",
-        "name": "LEO Token",
-        "price": 9.75,
-        "chg": 2.7
-      },
-      {
-        "symbol": "btw",
-        "name": "Bitway",
-        "price": 4.33,
-        "chg": 2.66
+        "symbol": "trx",
+        "name": "TRON",
+        "price": 0.278497,
+        "chg": 0.73
       }
     ],
     "losers_24h": [
       {
-        "symbol": "cro",
-        "name": "Cronos",
-        "price": 0.0328357,
-        "chg": -3.26
-      },
-      {
-        "symbol": "qnt",
-        "name": "Quant",
-        "price": 119.72,
-        "chg": -2.88
+        "symbol": "zec",
+        "name": "Zcash",
+        "price": 698.91,
+        "chg": -4.06
       },
       {
         "symbol": "okb",
         "name": "OKB",
-        "price": 85.53,
-        "chg": -1.74
+        "price": 82.93,
+        "chg": -3.93
       },
       {
-        "symbol": "ltc",
-        "name": "Litecoin",
-        "price": 39.89,
-        "chg": -1.03
+        "symbol": "btw",
+        "name": "Bitway",
+        "price": 4.19,
+        "chg": -3.83
       },
       {
-        "symbol": "gram",
-        "name": "Gram (prev. Toncoin)",
-        "price": 0.776083,
-        "chg": -0.78
+        "symbol": "near",
+        "name": "NEAR Protocol",
+        "price": 2.45,
+        "chg": -2.71
+      },
+      {
+        "symbol": "qnt",
+        "name": "Quant",
+        "price": 114.63,
+        "chg": -2.51
       }
     ],
     "gainers_7d": [
       {
         "symbol": "btw",
         "name": "Bitway",
-        "price": 4.33,
-        "chg": 68.23
-      },
-      {
-        "symbol": "xmr",
-        "name": "Monero",
-        "price": 359.61,
-        "chg": 24.71
+        "price": 4.19,
+        "chg": 123.35
       },
       {
         "symbol": "ltc",
         "name": "Litecoin",
-        "price": 39.89,
-        "chg": 17.11
+        "price": 39.75,
+        "chg": 15.99
+      },
+      {
+        "symbol": "xmr",
+        "name": "Monero",
+        "price": 342.38,
+        "chg": 9.07
       },
       {
         "symbol": "okb",
         "name": "OKB",
-        "price": 85.53,
-        "chg": 16.95
+        "price": 82.93,
+        "chg": 8.8
       },
       {
-        "symbol": "leo",
-        "name": "LEO Token",
-        "price": 9.75,
-        "chg": 10.17
+        "symbol": "hype",
+        "name": "Hyperliquid",
+        "price": 62.37,
+        "chg": 6.61
       }
     ],
     "losers_7d": [
       {
-        "symbol": "near",
-        "name": "NEAR Protocol",
-        "price": 2.51,
-        "chg": -13.23
-      },
-      {
         "symbol": "zec",
         "name": "Zcash",
-        "price": 723.74,
-        "chg": -11.41
+        "price": 698.91,
+        "chg": -10.5
+      },
+      {
+        "symbol": "near",
+        "name": "NEAR Protocol",
+        "price": 2.45,
+        "chg": -10.13
       },
       {
         "symbol": "sol",
         "name": "Solana",
-        "price": 57.6,
-        "chg": -5.11
+        "price": 57.7,
+        "chg": -5.52
+      },
+      {
+        "symbol": "ada",
+        "name": "Cardano",
+        "price": 0.123279,
+        "chg": -4.6
       },
       {
         "symbol": "hbar",
         "name": "Hedera",
-        "price": 0.04734405,
-        "chg": -4.82
-      },
-      {
-        "symbol": "tao",
-        "name": "Bittensor",
-        "price": 148.67,
-        "chg": -3.94
+        "price": 0.0472496,
+        "chg": -4.51
       }
     ],
     "gainers_30d": [
       {
         "symbol": "btw",
         "name": "Bitway",
-        "price": 4.33,
-        "chg": 444.59
-      },
-      {
-        "symbol": "figr_heloc",
-        "name": "Figure Heloc",
-        "price": 1.063,
-        "chg": 6.21
+        "price": 4.19,
+        "chg": 511.25
       },
       {
         "symbol": "leo",
         "name": "LEO Token",
-        "price": 9.75,
-        "chg": 5.41
+        "price": 9.56,
+        "chg": 2.86
       },
       {
         "symbol": "usyc",
         "name": "Circle USYC",
         "price": 1.15,
-        "chg": 0.27
+        "chg": 0.28
       },
       {
-        "symbol": "ousd",
-        "name": "Open USD",
-        "price": 1.001,
-        "chg": 0.15
+        "symbol": "usdf",
+        "name": "Falcon USD",
+        "price": 0.995692,
+        "chg": 0.17
+      },
+      {
+        "symbol": "u",
+        "name": "United Stables",
+        "price": 0.999947,
+        "chg": 0.04
       }
     ],
     "losers_30d": [
       {
         "symbol": "xmr",
         "name": "Monero",
-        "price": 359.61,
-        "chg": -31.61
-      },
-      {
-        "symbol": "uni",
-        "name": "Uniswap",
-        "price": 3.97,
-        "chg": -30.74
+        "price": 342.38,
+        "chg": -35.08
       },
       {
         "symbol": "btc",
         "name": "Bitcoin",
-        "price": 47733,
-        "chg": -30.18
+        "price": 47024,
+        "chg": -30.19
       },
       {
-        "symbol": "tao",
-        "name": "Bittensor",
-        "price": 148.67,
-        "chg": -30.01
+        "symbol": "gram",
+        "name": "Gram (prev. Toncoin)",
+        "price": 0.757569,
+        "chg": -29.16
       },
       {
         "symbol": "avax",
         "name": "Avalanche",
-        "price": 5.76,
-        "chg": -29.81
+        "price": 5.74,
+        "chg": -27.74
+      },
+      {
+        "symbol": "qnt",
+        "name": "Quant",
+        "price": 114.63,
+        "chg": -27.34
       }
     ]
   }
