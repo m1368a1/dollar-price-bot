@@ -1,78 +1,78 @@
 {
-  "timestamp": "2026-12-19 00:32",
+  "timestamp": "2026-12-19 06:16",
   "usd_sell": 290800,
   "usd_buy": 290600,
-  "gold_18k": 25174292,
-  "btc_usd": 45776.34,
+  "gold_18k": 25262015,
+  "btc_usd": 46948.7,
   "fear_greed": 12,
-  "btc_dominance": 53.1,
-  "market_cap": 1730000000000.0,
+  "btc_dominance": 53.4,
+  "market_cap": 1770000000000.0,
   "market_volume": 70000000000.0,
-  "market_change": -0.82,
+  "market_change": 1.38,
   "top10": [
     {
       "symbol": "btc",
-      "price": 45793,
-      "change_24h": 1.02251,
-      "market_cap": 921801790045
+      "price": 46978,
+      "change_24h": 4.69723,
+      "market_cap": 945458402913
     },
     {
       "symbol": "eth",
-      "price": 1522.1,
-      "change_24h": 4.85784,
-      "market_cap": 186214468549
+      "price": 1562.88,
+      "change_24h": 9.15224,
+      "market_cap": 191134581170
     },
     {
       "symbol": "usdt",
-      "price": 0.999235,
-      "change_24h": 0.05083,
-      "market_cap": 170048893544
+      "price": 0.99924,
+      "change_24h": 0.03869,
+      "market_cap": 170050995050
     },
     {
       "symbol": "usdc",
-      "price": 0.99964,
-      "change_24h": 0.02339,
-      "market_cap": 69190001007
+      "price": 0.999649,
+      "change_24h": 0.02115,
+      "market_cap": 69292689094
     },
     {
       "symbol": "bnb",
-      "price": 444.52,
-      "change_24h": 1.3408,
-      "market_cap": 58474290606
+      "price": 452.36,
+      "change_24h": 4.5475,
+      "market_cap": 59488311065
     },
     {
       "symbol": "xrp",
-      "price": 0.77398,
-      "change_24h": 0.17481,
-      "market_cap": 49345736935
+      "price": 0.791667,
+      "change_24h": 3.98208,
+      "market_cap": 50451940548
     },
     {
       "symbol": "sol",
-      "price": 58.66,
-      "change_24h": 3.57731,
-      "market_cap": 34936346605
+      "price": 60.09,
+      "change_24h": 8.01622,
+      "market_cap": 35795077388
     },
     {
       "symbol": "figr_heloc",
-      "price": 1.029,
-      "change_24h": 2.17536,
-      "market_cap": 29309911501
+      "price": 1.024,
+      "change_24h": 1.05456,
+      "market_cap": 29170498033
     },
     {
       "symbol": "trx",
-      "price": 0.280745,
-      "change_24h": 0.58284,
-      "market_cap": 26700140280
+      "price": 0.282127,
+      "change_24h": 0.85281,
+      "market_cap": 26829086862
     },
     {
       "symbol": "hype",
-      "price": 66.56,
-      "change_24h": 5.7374,
-      "market_cap": 15671721759
+      "price": 65.94,
+      "change_24h": 4.31424,
+      "market_cap": 15518492926
     }
   ],
   "signal": {
-    "score": 30,
+    "score": 25,
     "label": "🟢 سیگنال خرید",
     "factors": [
       {
@@ -80,11 +80,11 @@
         "tone": "neutral"
       },
       {
-        "text": "روند بیتکوین: خنثی؛ -2.9% در ۷ روز",
+        "text": "روند بیتکوین: خنثی؛ -1.2% در ۷ روز",
         "tone": "neutral"
       },
       {
-        "text": "BTC +2.3% در ۲۴ ساعت",
+        "text": "BTC +4.9% در ۲۴ ساعت",
         "tone": "neutral"
       },
       {
@@ -92,12 +92,16 @@
         "tone": "neutral"
       },
       {
-        "text": "معتدل: 58",
+        "text": "معتدل: 61",
         "tone": "neutral"
+      },
+      {
+        "text": "ستاره ثاقب (Shooting Star) — نشانه نزول",
+        "tone": "bearish"
       }
     ],
-    "confidence": 65,
-    "updated": "2026-12-19 00:32"
+    "confidence": 62,
+    "updated": "2026-12-19 06:16"
   },
   "whales": {
     "unconfirmed": {
@@ -113,8 +117,8 @@
   },
   "news_investing": [
     {
-      "title": "SEC قانون معاملات سهام چند دهه را در بازنگری عمده بازار لغو می کند",
-      "date": "2026-12-18 23:58",
+      "title": "بیت‌کوین بالای 47 هزار دلار معامله می شود زیرا خطرات نگهبانی باعث تغییر شکل بازار ارزهای دیجیتال شده است",
+      "date": "2026-12-19 05:56",
       "source": "Investing.com"
     }
   ],
@@ -128,22 +132,12 @@
       "title": "مدیر دارایی تریلیون دلاری ژاپن: کارشناسی ارشد در تجارت با شاون لیتل",
       "date": "Fri, 18 Dec 2026",
       "source": "Bloomberg"
-    },
-    {
-      "title": "سهام ایالات متحده برای سومین روز در AI Ebullience: بازارها افزایش یافت",
-      "date": "Thu, 17 Dec 2026",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "اقتصاددان ارشد گلدمن در مورد نوسانات ناوبری",
-      "date": "Fri, 18 Dec 2026",
-      "source": "Bloomberg"
     }
   ],
   "news": [
     {
-      "title": "SEC قانون معاملات سهام چند دهه را در بازنگری عمده بازار لغو می کند",
-      "date": "2026-12-18 23:58",
+      "title": "بیت‌کوین بالای 47 هزار دلار معامله می شود زیرا خطرات نگهبانی باعث تغییر شکل بازار ارزهای دیجیتال شده است",
+      "date": "2026-12-19 05:56",
       "source": "Investing.com"
     },
     {
@@ -155,210 +149,200 @@
       "title": "مدیر دارایی تریلیون دلاری ژاپن: کارشناسی ارشد در تجارت با شاون لیتل",
       "date": "Fri, 18 Dec 2026",
       "source": "Bloomberg"
-    },
-    {
-      "title": "سهام ایالات متحده برای سومین روز در AI Ebullience: بازارها افزایش یافت",
-      "date": "Thu, 17 Dec 2026",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "اقتصاددان ارشد گلدمن در مورد نوسانات ناوبری",
-      "date": "Fri, 18 Dec 2026",
-      "source": "Bloomberg"
     }
   ],
   "trends": {
-    "updated": "2026-12-19 00:32",
+    "updated": "2026-12-19 06:16",
     "gainers_24h": [
       {
         "symbol": "uni",
         "name": "Uniswap",
-        "price": 4.38,
-        "chg": 8.2
+        "price": 4.43,
+        "chg": 11.13
       },
       {
         "symbol": "pepe",
         "name": "Pepe",
-        "price": 4.08e-06,
-        "chg": 7.25
-      },
-      {
-        "symbol": "hype",
-        "name": "Hyperliquid",
-        "price": 66.56,
-        "chg": 5.74
-      },
-      {
-        "symbol": "qnt",
-        "name": "Quant",
-        "price": 123.05,
-        "chg": 5.48
+        "price": 4.12e-06,
+        "chg": 9.64
       },
       {
         "symbol": "eth",
         "name": "Ethereum",
-        "price": 1522.1,
-        "chg": 4.86
+        "price": 1562.88,
+        "chg": 9.15
+      },
+      {
+        "symbol": "sui",
+        "name": "Sui",
+        "price": 0.611843,
+        "chg": 8.97
+      },
+      {
+        "symbol": "doge",
+        "name": "Dogecoin",
+        "price": 0.04962664,
+        "chg": 8.57
       }
     ],
     "losers_24h": [
       {
-        "symbol": "xlm",
-        "name": "Stellar",
-        "price": 0.118181,
-        "chg": -2.2
-      },
-      {
-        "symbol": "gram",
-        "name": "Gram (prev. Toncoin)",
-        "price": 0.743374,
-        "chg": -2.08
+        "symbol": "btw",
+        "name": "Bitway",
+        "price": 3.66,
+        "chg": -1.18
       },
       {
         "symbol": "cro",
         "name": "Cronos",
-        "price": 0.03466223,
-        "chg": -1.51
+        "price": 0.0351089,
+        "chg": -0.86
       },
       {
-        "symbol": "bch",
-        "name": "Bitcoin Cash",
-        "price": 178.92,
-        "chg": -1.39
+        "symbol": "gram",
+        "name": "Gram (prev. Toncoin)",
+        "price": 0.749547,
+        "chg": -0.69
       },
       {
-        "symbol": "xmr",
-        "name": "Monero",
-        "price": 359.51,
-        "chg": -1.05
+        "symbol": "eursafo",
+        "name": "Spiko Amundi Overnight Swap Fund (EUR)",
+        "price": 1.089,
+        "chg": -0.58
+      },
+      {
+        "symbol": "paxg",
+        "name": "PAX Gold",
+        "price": 3633.59,
+        "chg": -0.58
       }
     ],
     "gainers_7d": [
       {
         "symbol": "ena",
         "name": "Ethena",
-        "price": 0.121564,
-        "chg": 24.77
-      },
-      {
-        "symbol": "uni",
-        "name": "Uniswap",
-        "price": 4.38,
-        "chg": 16.08
+        "price": 0.123497,
+        "chg": 19.05
       },
       {
         "symbol": "tao",
         "name": "Bittensor",
-        "price": 165.51,
-        "chg": 12.95
+        "price": 172.15,
+        "chg": 17.36
       },
       {
-        "symbol": "hype",
-        "name": "Hyperliquid",
-        "price": 66.56,
-        "chg": 10.84
+        "symbol": "uni",
+        "name": "Uniswap",
+        "price": 4.43,
+        "chg": 16.33
+      },
+      {
+        "symbol": "pepe",
+        "name": "Pepe",
+        "price": 4.12e-06,
+        "chg": 12.88
       },
       {
         "symbol": "cc",
         "name": "Canton",
-        "price": 0.076614,
-        "chg": 10.68
+        "price": 0.07861,
+        "chg": 12.61
       }
     ],
     "losers_7d": [
       {
-        "symbol": "btw",
-        "name": "Bitway",
-        "price": 3.62,
-        "chg": -20.03
-      },
-      {
-        "symbol": "near",
-        "name": "NEAR Protocol",
-        "price": 2.35,
-        "chg": -8.11
-      },
-      {
-        "symbol": "bch",
-        "name": "Bitcoin Cash",
-        "price": 178.92,
-        "chg": -6.3
-      },
-      {
         "symbol": "zec",
         "name": "Zcash",
-        "price": 676.52,
-        "chg": -5.99
+        "price": 683.31,
+        "chg": -6.49
       },
       {
         "symbol": "okb",
         "name": "OKB",
-        "price": 80.53,
-        "chg": -4.55
+        "price": 82.19,
+        "chg": -4.98
+      },
+      {
+        "symbol": "near",
+        "name": "NEAR Protocol",
+        "price": 2.44,
+        "chg": -4.96
+      },
+      {
+        "symbol": "leo",
+        "name": "LEO Token",
+        "price": 9.0,
+        "chg": -3.2
+      },
+      {
+        "symbol": "gram",
+        "name": "Gram (prev. Toncoin)",
+        "price": 0.749547,
+        "chg": -2.03
       }
     ],
     "gainers_30d": [
       {
         "symbol": "btw",
         "name": "Bitway",
-        "price": 3.62,
-        "chg": 669.17
-      },
-      {
-        "symbol": "ena",
-        "name": "Ethena",
-        "price": 0.121564,
-        "chg": 9.51
+        "price": 3.66,
+        "chg": 556.03
       },
       {
         "symbol": "pepe",
         "name": "Pepe",
-        "price": 4.08e-06,
-        "chg": 7.1
+        "price": 4.12e-06,
+        "chg": 8.82
+      },
+      {
+        "symbol": "ena",
+        "name": "Ethena",
+        "price": 0.123497,
+        "chg": 8.44
       },
       {
         "symbol": "figr_heloc",
         "name": "Figure Heloc",
-        "price": 1.029,
-        "chg": 1.54
+        "price": 1.024,
+        "chg": 0.99
       },
       {
-        "symbol": "hype",
-        "name": "Hyperliquid",
-        "price": 66.56,
-        "chg": 0.81
+        "symbol": "usyc",
+        "name": "Circle USYC",
+        "price": 1.15,
+        "chg": 0.32
       }
     ],
     "losers_30d": [
       {
-        "symbol": "xmr",
-        "name": "Monero",
-        "price": 359.51,
-        "chg": -28.0
-      },
-      {
         "symbol": "near",
         "name": "NEAR Protocol",
-        "price": 2.35,
-        "chg": -27.04
+        "price": 2.44,
+        "chg": -28.46
       },
       {
-        "symbol": "btc",
-        "name": "Bitcoin",
-        "price": 45793,
-        "chg": -26.46
+        "symbol": "xmr",
+        "name": "Monero",
+        "price": 362.77,
+        "chg": -27.68
       },
       {
         "symbol": "gram",
         "name": "Gram (prev. Toncoin)",
-        "price": 0.743374,
-        "chg": -25.73
+        "price": 0.749547,
+        "chg": -27.05
       },
       {
         "symbol": "zec",
         "name": "Zcash",
-        "price": 676.52,
-        "chg": -24.81
+        "price": 683.31,
+        "chg": -26.6
+      },
+      {
+        "symbol": "btc",
+        "name": "Bitcoin",
+        "price": 46978,
+        "chg": -25.92
       }
     ]
   }
