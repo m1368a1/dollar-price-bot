@@ -1,78 +1,78 @@
 {
-  "timestamp": "2026-12-30 00:42",
-  "usd_sell": 292400,
-  "usd_buy": 292200,
-  "gold_18k": 25266632,
-  "btc_usd": 48112.02,
+  "timestamp": "2026-12-30 07:56",
+  "usd_sell": 293000,
+  "usd_buy": 292800,
+  "gold_18k": 25116579,
+  "btc_usd": 48548.44,
   "fear_greed": 10,
   "btc_dominance": 54.2,
-  "market_cap": 1780000000000.0,
+  "market_cap": 1800000000000.0,
   "market_volume": 50000000000.0,
-  "market_change": -4.26,
+  "market_change": -1.46,
   "top10": [
     {
       "symbol": "btc",
-      "price": 48080,
-      "change_24h": -1.93237,
-      "market_cap": 967580155656
+      "price": 48561,
+      "change_24h": 0.04316,
+      "market_cap": 977165917475
     },
     {
       "symbol": "eth",
-      "price": 1540.62,
-      "change_24h": -2.10389,
-      "market_cap": 188489391750
+      "price": 1572.63,
+      "change_24h": 1.05398,
+      "market_cap": 192355253038
     },
     {
       "symbol": "usdt",
-      "price": 0.999301,
-      "change_24h": 0.01276,
-      "market_cap": 169247958010
+      "price": 0.999258,
+      "change_24h": 0.01244,
+      "market_cap": 169236228768
     },
     {
       "symbol": "usdc",
-      "price": 0.999755,
-      "change_24h": 0.00724,
-      "market_cap": 69153115378
+      "price": 0.999696,
+      "change_24h": -0.00013,
+      "market_cap": 69090262208
     },
     {
       "symbol": "bnb",
-      "price": 456.86,
-      "change_24h": -1.14965,
-      "market_cap": 60080752294
+      "price": 458.97,
+      "change_24h": -0.36009,
+      "market_cap": 60349943326
     },
     {
       "symbol": "xrp",
-      "price": 0.750056,
-      "change_24h": -2.70757,
-      "market_cap": 47813559265
+      "price": 0.755713,
+      "change_24h": -0.46776,
+      "market_cap": 48167794099
     },
     {
       "symbol": "sol",
-      "price": 59.44,
-      "change_24h": -0.79905,
-      "market_cap": 35476571647
+      "price": 60.0,
+      "change_24h": 0.53734,
+      "market_cap": 35802577783
     },
     {
       "symbol": "figr_heloc",
       "price": 1.035,
-      "change_24h": 2.37621,
-      "market_cap": 29938057265
+      "change_24h": null,
+      "market_cap": 29940054842
     },
     {
       "symbol": "trx",
-      "price": 0.285081,
-      "change_24h": 0.2254,
-      "market_cap": 27113719081
+      "price": 0.285719,
+      "change_24h": -0.05828,
+      "market_cap": 27173357946
     },
     {
-      "symbol": "hype",
-      "price": 64.85,
-      "change_24h": -6.38678,
-      "market_cap": 15232900371
+      "symbol": "zec",
+      "price": 945.64,
+      "change_24h": 16.07017,
+      "market_cap": 16152833441
     }
   ],
   "signal": {
-    "score": 50,
+    "score": 30,
     "label": "🟢 سیگنال خرید",
     "factors": [
       {
@@ -80,11 +80,11 @@
         "tone": "neutral"
       },
       {
-        "text": "روند بیتکوین: خنثی؛ +1.4% در ۷ روز",
+        "text": "روند بیتکوین: خنثی؛ +2.5% در ۷ روز",
         "tone": "neutral"
       },
       {
-        "text": "BTC -1.8% در ۲۴ ساعت",
+        "text": "BTC -0.7% در ۲۴ ساعت",
         "tone": "neutral"
       },
       {
@@ -92,49 +92,45 @@
         "tone": "neutral"
       },
       {
-        "text": "معتدل: 65",
+        "text": "معتدل: 66",
         "tone": "neutral"
-      },
-      {
-        "text": "انگولفینگ صعودی (Bullish Engulfing) — نشانه صعود",
-        "tone": "bullish"
       }
     ],
-    "confidence": 75,
-    "updated": "2026-12-30 00:42"
+    "confidence": 65,
+    "updated": "2026-12-30 07:57"
   },
   "whales": {
     "unconfirmed": {
-      "score": 19,
+      "score": 27,
       "level": "کم",
       "count": 3,
-      "total_btc": 351.59,
+      "total_btc": 1235.44,
       "mega_whales": 0,
-      "large_whales": 0,
-      "medium_whales": 3,
+      "large_whales": 1,
+      "medium_whales": 2,
       "top": [
         {
-          "btc": 117.49,
-          "tier": "متوسط",
-          "fee": 1e-05,
-          "inputs": 1,
-          "outputs": 3,
+          "btc": 647.71,
+          "tier": "بزرگ",
+          "fee": 4.18e-06,
+          "inputs": 2,
+          "outputs": 2,
           "direction": "unknown"
         },
         {
-          "btc": 117.17,
+          "btc": 471.35,
           "tier": "متوسط",
-          "fee": 1e-05,
-          "inputs": 1,
-          "outputs": 3,
+          "fee": 4.45e-05,
+          "inputs": 9,
+          "outputs": 8,
           "direction": "unknown"
         },
         {
-          "btc": 116.93,
+          "btc": 116.38,
           "tier": "متوسط",
-          "fee": 1e-05,
-          "inputs": 1,
-          "outputs": 3,
+          "fee": 2.7e-05,
+          "inputs": 4,
+          "outputs": 2,
           "direction": "unknown"
         }
       ]
@@ -142,48 +138,63 @@
   },
   "news_investing": [
     {
-      "title": "معاملات آتی سهام ایالات متحده پس از پایین آمدن وال استنت کاهش یافت. دقایق فدرال در انتظار بود",
-      "date": "2026-12-30 00:05",
+      "title": "در حالی که سرمایه گذاران از حملات اخیر خودداری می کنند، قیمت نفت بیش از 1 درصد سقوط می کند",
+      "date": "2026-12-30 07:24",
       "source": "Investing.com"
     }
   ],
   "news_bloomberg": [
+    {
+      "title": "طلا با تثبیت دلار در آستانه دقایق جلسه فدرال رزرو افزایش یافت",
+      "date": "Tue, 29 Dec 2026",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "قیمت سهام تا پایان سال 2026 افزایش می یابد، ین پیشرفت می کند: بازارها بسته می شوند",
+      "date": "Tue, 29 Dec 2026",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "برترین پالایشگاه های دولتی هند خرید دلار را به بازار آزاد تغییر می دهند",
+      "date": "Wed, 30 Dec 2026",
+      "source": "Bloomberg"
+    },
     {
       "title": "آخرین اخبار و تحلیل بازار نفت در 30 دسامبر",
       "date": "Tue, 29 Dec 2026",
       "source": "Bloomberg"
     },
     {
-      "title": "سهام آسیایی کاهش می یابد، خزانه داری از دست می دهد: بازارها بسته می شوند",
-      "date": "Tue, 29 Dec 2026",
+      "title": "ترامپ پیشنهاد کرد ایران ممکن است منبع فناوری تسلیحات کوبا باشد",
+      "date": "Wed, 30 Dec 2026",
       "source": "Bloomberg"
     },
     {
       "title": "ارزش دلار بهترین سال از سال 2024 به عنوان سرمایه گذاران برای سود بیشتر",
-      "date": "Tue, 29 Dec 2026",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "با افزایش بازدهی خزانه داری با افزایش ریسک تورم، طلا کاهش می یابد",
-      "date": "Tue, 29 Dec 2026",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "S&P 500 سیگنال \"Death Cross\" را به AI Selloff ارسال می کند: بازارها بسته می شوند",
-      "date": "Mon, 28 Dec 2026",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "رالی فناوری، سهام بازارهای نوظهور را به دلیل سهولت نگرانی های تراشه افزایش می دهد",
       "date": "Tue, 29 Dec 2026",
       "source": "Bloomberg"
     }
   ],
   "news": [
     {
-      "title": "معاملات آتی سهام ایالات متحده پس از پایین آمدن وال استنت کاهش یافت. دقایق فدرال در انتظار بود",
-      "date": "2026-12-30 00:05",
+      "title": "در حالی که سرمایه گذاران از حملات اخیر خودداری می کنند، قیمت نفت بیش از 1 درصد سقوط می کند",
+      "date": "2026-12-30 07:24",
       "source": "Investing.com"
+    },
+    {
+      "title": "طلا با تثبیت دلار در آستانه دقایق جلسه فدرال رزرو افزایش یافت",
+      "date": "Tue, 29 Dec 2026",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "قیمت سهام تا پایان سال 2026 افزایش می یابد، ین پیشرفت می کند: بازارها بسته می شوند",
+      "date": "Tue, 29 Dec 2026",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "برترین پالایشگاه های دولتی هند خرید دلار را به بازار آزاد تغییر می دهند",
+      "date": "Wed, 30 Dec 2026",
+      "source": "Bloomberg"
     },
     {
       "title": "آخرین اخبار و تحلیل بازار نفت در 30 دسامبر",
@@ -191,223 +202,208 @@
       "source": "Bloomberg"
     },
     {
-      "title": "سهام آسیایی کاهش می یابد، خزانه داری از دست می دهد: بازارها بسته می شوند",
-      "date": "Tue, 29 Dec 2026",
+      "title": "ترامپ پیشنهاد کرد ایران ممکن است منبع فناوری تسلیحات کوبا باشد",
+      "date": "Wed, 30 Dec 2026",
       "source": "Bloomberg"
     },
     {
       "title": "ارزش دلار بهترین سال از سال 2024 به عنوان سرمایه گذاران برای سود بیشتر",
       "date": "Tue, 29 Dec 2026",
       "source": "Bloomberg"
-    },
-    {
-      "title": "با افزایش بازدهی خزانه داری با افزایش ریسک تورم، طلا کاهش می یابد",
-      "date": "Tue, 29 Dec 2026",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "S&P 500 سیگنال \"Death Cross\" را به AI Selloff ارسال می کند: بازارها بسته می شوند",
-      "date": "Mon, 28 Dec 2026",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "رالی فناوری، سهام بازارهای نوظهور را به دلیل سهولت نگرانی های تراشه افزایش می دهد",
-      "date": "Tue, 29 Dec 2026",
-      "source": "Bloomberg"
     }
   ],
   "trends": {
-    "updated": "2026-12-30 00:42",
+    "updated": "2026-12-30 07:56",
     "gainers_24h": [
-      {
-        "symbol": "near",
-        "name": "NEAR Protocol",
-        "price": 2.35,
-        "chg": 6.46
-      },
       {
         "symbol": "zec",
         "name": "Zcash",
-        "price": 868.13,
-        "chg": 6.45
+        "price": 945.64,
+        "chg": 16.07
       },
       {
         "symbol": "cc",
         "name": "Canton",
-        "price": 0.091478,
-        "chg": 3.97
+        "price": 0.097775,
+        "chg": 11.73
       },
       {
-        "symbol": "figr_heloc",
-        "name": "Figure Heloc",
-        "price": 1.035,
-        "chg": 2.38
+        "symbol": "near",
+        "name": "NEAR Protocol",
+        "price": 2.36,
+        "chg": 6.31
+      },
+      {
+        "symbol": "pepe",
+        "name": "Pepe",
+        "price": 3.83e-06,
+        "chg": 2.28
       },
       {
         "symbol": "xmr",
         "name": "Monero",
-        "price": 398.61,
-        "chg": 1.61
+        "price": 398.05,
+        "chg": 1.63
       }
     ],
     "losers_24h": [
       {
+        "symbol": "tao",
+        "name": "Bittensor",
+        "price": 163.73,
+        "chg": -7.23
+      },
+      {
         "symbol": "hype",
         "name": "Hyperliquid",
-        "price": 64.85,
-        "chg": -6.39
+        "price": 64.8,
+        "chg": -5.1
       },
       {
-        "symbol": "ena",
-        "name": "Ethena",
-        "price": 0.117255,
-        "chg": -4.97
-      },
-      {
-        "symbol": "qnt",
-        "name": "Quant",
-        "price": 113.63,
-        "chg": -4.06
+        "symbol": "vvv",
+        "name": "Venice Token",
+        "price": 36.19,
+        "chg": -4.22
       },
       {
         "symbol": "gram",
         "name": "Gram (prev. Toncoin)",
-        "price": 0.681019,
-        "chg": -3.65
+        "price": 0.680295,
+        "chg": -3.08
       },
       {
-        "symbol": "bch",
-        "name": "Bitcoin Cash",
-        "price": 178.91,
-        "chg": -2.88
+        "symbol": "qnt",
+        "name": "Quant",
+        "price": 115.06,
+        "chg": -2.1
       }
     ],
     "gainers_7d": [
       {
-        "symbol": "vvv",
-        "name": "Venice Token",
-        "price": 36.01,
-        "chg": 18.72
-      },
-      {
         "symbol": "zec",
         "name": "Zcash",
-        "price": 868.13,
-        "chg": 7.4
+        "price": 945.64,
+        "chg": 31.76
+      },
+      {
+        "symbol": "vvv",
+        "name": "Venice Token",
+        "price": 36.19,
+        "chg": 22.77
       },
       {
         "symbol": "cc",
         "name": "Canton",
-        "price": 0.091478,
-        "chg": 6.07
+        "price": 0.097775,
+        "chg": 20.46
       },
       {
-        "symbol": "okb",
-        "name": "OKB",
-        "price": 86.73,
-        "chg": 5.98
+        "symbol": "uni",
+        "name": "Uniswap",
+        "price": 4.6,
+        "chg": 9.12
       },
       {
-        "symbol": "tao",
-        "name": "Bittensor",
-        "price": 179.9,
-        "chg": 4.06
+        "symbol": "near",
+        "name": "NEAR Protocol",
+        "price": 2.36,
+        "chg": 8.63
       }
     ],
     "losers_7d": [
       {
         "symbol": "doge",
         "name": "Dogecoin",
-        "price": 0.04628975,
-        "chg": -10.46
-      },
-      {
-        "symbol": "ltc",
-        "name": "Litecoin",
-        "price": 39.34,
-        "chg": -9.32
+        "price": 0.0465899,
+        "chg": -5.77
       },
       {
         "symbol": "gram",
         "name": "Gram (prev. Toncoin)",
-        "price": 0.681019,
-        "chg": -8.7
+        "price": 0.680295,
+        "chg": -5.43
       },
       {
-        "symbol": "qnt",
-        "name": "Quant",
-        "price": 113.63,
-        "chg": -8.33
+        "symbol": "ltc",
+        "name": "Litecoin",
+        "price": 39.62,
+        "chg": -4.61
       },
       {
-        "symbol": "pepe",
-        "name": "Pepe",
-        "price": 3.78e-06,
-        "chg": -7.66
+        "symbol": "shib",
+        "name": "Shiba Inu",
+        "price": 3.08e-06,
+        "chg": -3.46
+      },
+      {
+        "symbol": "xlm",
+        "name": "Stellar",
+        "price": 0.109273,
+        "chg": -2.85
       }
     ],
     "gainers_30d": [
       {
         "symbol": "vvv",
         "name": "Venice Token",
-        "price": 36.01,
-        "chg": 42.54
+        "price": 36.19,
+        "chg": 39.5
       },
       {
         "symbol": "cc",
         "name": "Canton",
-        "price": 0.091478,
-        "chg": 22.49
-      },
-      {
-        "symbol": "ena",
-        "name": "Ethena",
-        "price": 0.117255,
-        "chg": 20.17
+        "price": 0.097775,
+        "chg": 32.6
       },
       {
         "symbol": "zec",
         "name": "Zcash",
-        "price": 868.13,
-        "chg": 19.5
+        "price": 945.64,
+        "chg": 23.56
+      },
+      {
+        "symbol": "ena",
+        "name": "Ethena",
+        "price": 0.121568,
+        "chg": 20.69
       },
       {
         "symbol": "pepe",
         "name": "Pepe",
-        "price": 3.78e-06,
-        "chg": 10.66
+        "price": 3.83e-06,
+        "chg": 8.24
       }
     ],
     "losers_30d": [
       {
         "symbol": "gram",
         "name": "Gram (prev. Toncoin)",
-        "price": 0.681019,
-        "chg": -29.45
+        "price": 0.680295,
+        "chg": -30.43
       },
       {
         "symbol": "near",
         "name": "NEAR Protocol",
-        "price": 2.35,
-        "chg": -21.59
+        "price": 2.36,
+        "chg": -22.2
       },
       {
         "symbol": "cro",
         "name": "Cronos",
-        "price": 0.03135634,
-        "chg": -19.82
+        "price": 0.03153433,
+        "chg": -20.32
       },
       {
         "symbol": "xrp",
         "name": "XRP",
-        "price": 0.750056,
-        "chg": -19.31
+        "price": 0.755713,
+        "chg": -19.96
       },
       {
-        "symbol": "btc",
-        "name": "Bitcoin",
-        "price": 48080,
-        "chg": -19.08
+        "symbol": "doge",
+        "name": "Dogecoin",
+        "price": 0.0465899,
+        "chg": -19.3
       }
     ]
   }
