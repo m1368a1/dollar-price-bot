@@ -1,90 +1,90 @@
 {
-  "timestamp": "2027-01-01 17:28",
-  "usd_sell": 295800,
-  "usd_buy": 295600,
-  "gold_18k": 25139664,
-  "btc_usd": 49213.5,
+  "timestamp": "2027-01-01 23:42",
+  "usd_sell": 296000,
+  "usd_buy": 295800,
+  "gold_18k": 25190452,
+  "btc_usd": 47177.7,
   "fear_greed": 19,
-  "btc_dominance": 54.2,
-  "market_cap": 1830000000000.0,
+  "btc_dominance": 53.7,
+  "market_cap": 1770000000000.0,
   "market_volume": 40000000000.0,
-  "market_change": -1.97,
+  "market_change": -5.94,
   "top10": [
     {
       "symbol": "btc",
-      "price": 49253,
-      "change_24h": 0.08067,
-      "market_cap": 991191879609
+      "price": 47208,
+      "change_24h": -4.02247,
+      "market_cap": 949915459591
     },
     {
       "symbol": "eth",
-      "price": 1622.18,
-      "change_24h": 2.36917,
-      "market_cap": 198482940882
+      "price": 1542.73,
+      "change_24h": -3.14545,
+      "market_cap": 188709620086
     },
     {
       "symbol": "usdt",
-      "price": 0.999198,
-      "change_24h": -0.00741,
-      "market_cap": 169138161639
+      "price": 0.999276,
+      "change_24h": 0.0287,
+      "market_cap": 169177295575
     },
     {
       "symbol": "usdc",
-      "price": 0.999774,
-      "change_24h": -0.00143,
-      "market_cap": 68814906552
+      "price": 0.999791,
+      "change_24h": 0.01386,
+      "market_cap": 68786864090
     },
     {
       "symbol": "bnb",
-      "price": 465.23,
-      "change_24h": 0.71238,
-      "market_cap": 61181867778
+      "price": 448.46,
+      "change_24h": -2.89976,
+      "market_cap": 58973363264
     },
     {
       "symbol": "xrp",
-      "price": 0.7535,
-      "change_24h": 2.5886,
-      "market_cap": 48033050595
+      "price": 0.726965,
+      "change_24h": -1.46353,
+      "market_cap": 46341388077
     },
     {
       "symbol": "sol",
-      "price": 61.08,
-      "change_24h": 2.78953,
-      "market_cap": 36464076242
+      "price": 58.46,
+      "change_24h": -1.82712,
+      "market_cap": 34889495188
     },
     {
       "symbol": "figr_heloc",
-      "price": 1.039,
-      "change_24h": 1.24682,
-      "market_cap": 30113857018
+      "price": 1.068,
+      "change_24h": 3.43247,
+      "market_cap": 30940633229
     },
     {
       "symbol": "trx",
-      "price": 0.286879,
-      "change_24h": 0.21705,
-      "market_cap": 27285066517
+      "price": 0.285072,
+      "change_24h": -0.34921,
+      "market_cap": 27110660127
     },
     {
       "symbol": "zec",
-      "price": 1041.62,
-      "change_24h": 1.88222,
-      "market_cap": 17812415987
+      "price": 992.74,
+      "change_24h": -1.6436,
+      "market_cap": 16975763896
     }
   ],
   "signal": {
-    "score": 50,
-    "label": "🟢 سیگنال خرید",
+    "score": -5,
+    "label": "🟡 سیگنال صبر",
     "factors": [
       {
         "text": "ترس شدید (19/100)",
         "tone": "neutral"
       },
       {
-        "text": "روند بیتکوین: خنثی؛ -0.2% در ۷ روز",
+        "text": "روند بیتکوین: خنثی؛ -5.2% در ۷ روز",
         "tone": "neutral"
       },
       {
-        "text": "BTC +0.3% در ۲۴ ساعت",
+        "text": "BTC -4.6% در ۲۴ ساعت",
         "tone": "neutral"
       },
       {
@@ -92,16 +92,16 @@
         "tone": "neutral"
       },
       {
-        "text": "معتدل: 62",
+        "text": "معتدل: 55",
         "tone": "neutral"
       },
       {
-        "text": "سه سرباز سفید (Three White Soldiers) — نشانه صعود",
-        "tone": "bullish"
+        "text": "سه کلاغ سیاه (Three Black Crows) — نشانه نزول",
+        "tone": "bearish"
       }
     ],
-    "confidence": 75,
-    "updated": "2027-01-01 17:28"
+    "confidence": 52,
+    "updated": "2027-01-01 23:43"
   },
   "whales": {
     "unconfirmed": {
@@ -117,282 +117,252 @@
   },
   "news_investing": [
     {
-      "title": "BYD به عنوان چهارمین خودروساز بزرگ برزیل، سال 2026 را به پایان می رساند و سهم بازار را تقریبا دو برابر می کند",
-      "date": "2027-01-01 16:42",
+      "title": "بیت‌کوین سال 2027 را با زیان آغاز می کند زیرا سال جدید نوید درد نرخ بیشتر است",
+      "date": "2027-01-01 22:47",
       "source": "Investing.com"
     },
     {
-      "title": "کیف پول بایننس خدمات رله کریپتو را پس از یک حادثه امنیتی به حالت تعلیق در می آورد",
-      "date": "2027-01-01 12:00",
+      "title": "پس از اعلام تعرفه 15 درصدی آمریکا، گلدمن ساکس برترین سهام مس خود را معرفی کرد",
+      "date": "2027-01-01 19:11",
+      "source": "Investing.com"
+    },
+    {
+      "title": "PMI تولیدی و فدرال رزرو از جمله رویدادهای اقتصادی که قرار است روز دوشنبه برگزار شود",
+      "date": "2027-01-01 19:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "BYD به عنوان چهارمین خودروساز بزرگ برزیل، سال 2026 را به پایان می رساند و سهم بازار را تقریبا دو برابر می کند",
+      "date": "2027-01-01 16:42",
       "source": "Investing.com"
     }
   ],
   "news_bloomberg": [
     {
-      "title": "چگونه سقوط بازار سهام در سال 87 منجر به پیشنهاد ازدواج شد؟",
-      "date": "Thu, 31 Dec 2026",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "سهام نوظهور چهارمین سال سود را به عنوان نفت هرالد ریسک می کند",
-      "date": "Thu, 31 Dec 2026",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "با افزایش قیمت نفت به دلیل نگرانی‌های جنگ جدید، سهام سقوط می‌کند",
-      "date": "Thu, 31 Dec 2026",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "با افزایش قیمت نفت به دلیل نگرانی‌های جنگ جدید: بازارها به هم می‌ریزند، سهام سقوط می‌کند",
-      "date": "Wed, 30 Dec 2026",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "نفت سال را با ضربه‌ای دیگر به پایان می‌رساند تا بازار برای مازاد عرضه آماده شود",
-      "date": "Wed, 30 Dec 2026",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "معیار خزانه داری ایالات متحده سال را در بالاترین سطح از سال 1999 به پایان می رساند",
-      "date": "Thu, 31 Dec 2026",
+      "title": "ترامپ می گوید آمریکا در ایران حملات موشکی و پهپادی انجام می دهد",
+      "date": "Fri, 01 Jan 2027",
       "source": "Bloomberg"
     }
   ],
   "news": [
+    {
+      "title": "بیت‌کوین سال 2027 را با زیان آغاز می کند زیرا سال جدید نوید درد نرخ بیشتر است",
+      "date": "2027-01-01 22:47",
+      "source": "Investing.com"
+    },
+    {
+      "title": "پس از اعلام تعرفه 15 درصدی آمریکا، گلدمن ساکس برترین سهام مس خود را معرفی کرد",
+      "date": "2027-01-01 19:11",
+      "source": "Investing.com"
+    },
+    {
+      "title": "PMI تولیدی و فدرال رزرو از جمله رویدادهای اقتصادی که قرار است روز دوشنبه برگزار شود",
+      "date": "2027-01-01 19:00",
+      "source": "Investing.com"
+    },
     {
       "title": "BYD به عنوان چهارمین خودروساز بزرگ برزیل، سال 2026 را به پایان می رساند و سهم بازار را تقریبا دو برابر می کند",
       "date": "2027-01-01 16:42",
       "source": "Investing.com"
     },
     {
-      "title": "کیف پول بایننس خدمات رله کریپتو را پس از یک حادثه امنیتی به حالت تعلیق در می آورد",
-      "date": "2027-01-01 12:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "چگونه سقوط بازار سهام در سال 87 منجر به پیشنهاد ازدواج شد؟",
-      "date": "Thu, 31 Dec 2026",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "سهام نوظهور چهارمین سال سود را به عنوان نفت هرالد ریسک می کند",
-      "date": "Thu, 31 Dec 2026",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "با افزایش قیمت نفت به دلیل نگرانی‌های جنگ جدید، سهام سقوط می‌کند",
-      "date": "Thu, 31 Dec 2026",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "با افزایش قیمت نفت به دلیل نگرانی‌های جنگ جدید: بازارها به هم می‌ریزند، سهام سقوط می‌کند",
-      "date": "Wed, 30 Dec 2026",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "نفت سال را با ضربه‌ای دیگر به پایان می‌رساند تا بازار برای مازاد عرضه آماده شود",
-      "date": "Wed, 30 Dec 2026",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "معیار خزانه داری ایالات متحده سال را در بالاترین سطح از سال 1999 به پایان می رساند",
-      "date": "Thu, 31 Dec 2026",
+      "title": "ترامپ می گوید آمریکا در ایران حملات موشکی و پهپادی انجام می دهد",
+      "date": "Fri, 01 Jan 2027",
       "source": "Bloomberg"
     }
   ],
   "trends": {
-    "updated": "2027-01-01 17:28",
+    "updated": "2027-01-01 23:42",
     "gainers_24h": [
+      {
+        "symbol": "qnt",
+        "name": "Quant",
+        "price": 120.19,
+        "chg": 5.24
+      },
       {
         "symbol": "vvv",
         "name": "Venice Token",
-        "price": 39.12,
-        "chg": 12.52
+        "price": 36.32,
+        "chg": 4.29
       },
       {
-        "symbol": "ena",
-        "name": "Ethena",
-        "price": 0.131009,
-        "chg": 7.93
+        "symbol": "figr_heloc",
+        "name": "Figure Heloc",
+        "price": 1.068,
+        "chg": 3.43
       },
       {
         "symbol": "near",
         "name": "NEAR Protocol",
-        "price": 2.72,
-        "chg": 7.76
+        "price": 2.59,
+        "chg": 3.23
       },
       {
-        "symbol": "qnt",
-        "name": "Quant",
-        "price": 120.6,
-        "chg": 6.64
-      },
-      {
-        "symbol": "hype",
-        "name": "Hyperliquid",
-        "price": 73.59,
-        "chg": 5.57
+        "symbol": "ena",
+        "name": "Ethena",
+        "price": 0.123393,
+        "chg": 1.08
       }
     ],
     "losers_24h": [
       {
+        "symbol": "cc",
+        "name": "Canton",
+        "price": 0.099437,
+        "chg": -9.16
+      },
+      {
         "symbol": "tao",
         "name": "Bittensor",
-        "price": 153.88,
-        "chg": -1.25
+        "price": 144.56,
+        "chg": -7.09
       },
       {
-        "symbol": "pepe",
-        "name": "Pepe",
-        "price": 3.71e-06,
-        "chg": -0.87
+        "symbol": "doge",
+        "name": "Dogecoin",
+        "price": 0.04372464,
+        "chg": -4.88
       },
       {
-        "symbol": "leo",
-        "name": "LEO Token",
-        "price": 9.06,
-        "chg": -0.12
+        "symbol": "btc",
+        "name": "Bitcoin",
+        "price": 47208,
+        "chg": -4.02
       },
       {
-        "symbol": "ousd",
-        "name": "Open USD",
-        "price": 0.999309,
-        "chg": -0.04
-      },
-      {
-        "symbol": "eursafo",
-        "name": "Spiko Amundi Overnight Swap Fund (EUR)",
-        "price": 1.077,
-        "chg": -0.03
+        "symbol": "wbt",
+        "name": "WhiteBIT Coin",
+        "price": 48.14,
+        "chg": -3.88
       }
     ],
     "gainers_7d": [
       {
         "symbol": "zec",
         "name": "Zcash",
-        "price": 1041.62,
-        "chg": 29.89
+        "price": 992.74,
+        "chg": 21.89
       },
       {
         "symbol": "cc",
         "name": "Canton",
-        "price": 0.100529,
-        "chg": 20.81
+        "price": 0.099437,
+        "chg": 15.64
       },
       {
         "symbol": "near",
         "name": "NEAR Protocol",
-        "price": 2.72,
-        "chg": 20.49
+        "price": 2.59,
+        "chg": 14.74
       },
       {
         "symbol": "vvv",
         "name": "Venice Token",
-        "price": 39.12,
-        "chg": 20.27
+        "price": 36.32,
+        "chg": 13.13
       },
       {
         "symbol": "okb",
         "name": "OKB",
-        "price": 90.81,
-        "chg": 10.64
+        "price": 88.42,
+        "chg": 8.51
       }
     ],
     "losers_7d": [
       {
         "symbol": "tao",
         "name": "Bittensor",
-        "price": 153.88,
-        "chg": -8.95
-      },
-      {
-        "symbol": "xlm",
-        "name": "Stellar",
-        "price": 0.108179,
-        "chg": -8.94
+        "price": 144.56,
+        "chg": -15.66
       },
       {
         "symbol": "doge",
         "name": "Dogecoin",
-        "price": 0.04655285,
-        "chg": -7.65
+        "price": 0.04372464,
+        "chg": -12.72
       },
       {
-        "symbol": "xrp",
-        "name": "XRP",
-        "price": 0.7535,
-        "chg": -7.45
+        "symbol": "xlm",
+        "name": "Stellar",
+        "price": 0.104405,
+        "chg": -11.5
       },
       {
         "symbol": "hbar",
         "name": "Hedera",
-        "price": 0.04419314,
-        "chg": -6.54
+        "price": 0.04197888,
+        "chg": -10.8
+      },
+      {
+        "symbol": "xrp",
+        "name": "XRP",
+        "price": 0.726965,
+        "chg": -10.74
       }
     ],
     "gainers_30d": [
       {
         "symbol": "vvv",
         "name": "Venice Token",
-        "price": 39.12,
-        "chg": 54.69
+        "price": 36.32,
+        "chg": 57.16
       },
       {
         "symbol": "cc",
         "name": "Canton",
-        "price": 0.100529,
-        "chg": 30.83
+        "price": 0.099437,
+        "chg": 32.55
       },
       {
         "symbol": "zec",
         "name": "Zcash",
-        "price": 1041.62,
-        "chg": 30.66
+        "price": 992.74,
+        "chg": 28.13
       },
       {
         "symbol": "ena",
         "name": "Ethena",
-        "price": 0.131009,
-        "chg": 21.46
+        "price": 0.123393,
+        "chg": 17.36
       },
       {
         "symbol": "hype",
         "name": "Hyperliquid",
-        "price": 73.59,
-        "chg": 9.1
+        "price": 70.4,
+        "chg": 7.86
       }
     ],
     "losers_30d": [
       {
         "symbol": "gram",
         "name": "Gram (prev. Toncoin)",
-        "price": 0.705625,
-        "chg": -25.87
+        "price": 0.686984,
+        "chg": -25.93
       },
       {
         "symbol": "doge",
         "name": "Dogecoin",
-        "price": 0.04655285,
-        "chg": -21.46
+        "price": 0.04372464,
+        "chg": -25.16
       },
       {
-        "symbol": "qnt",
-        "name": "Quant",
-        "price": 120.6,
-        "chg": -20.85
+        "symbol": "tao",
+        "name": "Bittensor",
+        "price": 144.56,
+        "chg": -22.16
       },
       {
         "symbol": "xrp",
         "name": "XRP",
-        "price": 0.7535,
-        "chg": -19.8
+        "price": 0.726965,
+        "chg": -21.83
       },
       {
-        "symbol": "btc",
-        "name": "Bitcoin",
-        "price": 49253,
-        "chg": -17.76
+        "symbol": "near",
+        "name": "NEAR Protocol",
+        "price": 2.59,
+        "chg": -21.06
       }
     ]
   }
