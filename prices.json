@@ -1,78 +1,78 @@
 {
-  "timestamp": "2027-01-01 00:41",
+  "timestamp": "2027-01-01 08:25",
   "usd_sell": 298800,
   "usd_buy": 298600,
-  "gold_18k": 25335888,
-  "btc_usd": 49324.3,
+  "gold_18k": 25208920,
+  "btc_usd": 49351.31,
   "fear_greed": 19,
-  "btc_dominance": 54.5,
+  "btc_dominance": 54.4,
   "market_cap": 1820000000000.0,
-  "market_volume": 70000000000.0,
-  "market_change": -3.45,
+  "market_volume": 60000000000.0,
+  "market_change": -5.02,
   "top10": [
     {
       "symbol": "btc",
-      "price": 49352,
-      "change_24h": -2.81354,
-      "market_cap": 993146983145
+      "price": 49368,
+      "change_24h": -3.48481,
+      "market_cap": 993498917102
     },
     {
       "symbol": "eth",
-      "price": 1597.89,
-      "change_24h": -1.4887,
-      "market_cap": 195506049216
+      "price": 1602.15,
+      "change_24h": -2.37353,
+      "market_cap": 196031910228
     },
     {
       "symbol": "usdt",
-      "price": 0.999066,
-      "change_24h": -0.02251,
-      "market_cap": 169115787089
+      "price": 0.999036,
+      "change_24h": -0.02217,
+      "market_cap": 169110675192
     },
     {
       "symbol": "usdc",
-      "price": 0.999728,
-      "change_24h": 0.00441,
-      "market_cap": 68872621483
+      "price": 0.999679,
+      "change_24h": 0.00183,
+      "market_cap": 68850169573
     },
     {
       "symbol": "bnb",
-      "price": 463.57,
-      "change_24h": -0.86868,
-      "market_cap": 60959931381
+      "price": 462.77,
+      "change_24h": -2.61263,
+      "market_cap": 60857190335
     },
     {
       "symbol": "xrp",
-      "price": 0.74089,
-      "change_24h": -2.96542,
-      "market_cap": 47231290466
+      "price": 0.743246,
+      "change_24h": -2.74606,
+      "market_cap": 47379413239
     },
     {
       "symbol": "sol",
-      "price": 59.88,
-      "change_24h": -1.98055,
-      "market_cap": 35743397229
+      "price": 60.11,
+      "change_24h": -1.2446,
+      "market_cap": 35884690532
     },
     {
       "symbol": "figr_heloc",
-      "price": 1.034,
-      "change_24h": 2.51798,
-      "market_cap": 29875469851
+      "price": 1.04,
+      "change_24h": 1.26239,
+      "market_cap": 30041380505
     },
     {
       "symbol": "trx",
-      "price": 0.285744,
-      "change_24h": -0.26131,
-      "market_cap": 27178664127
+      "price": 0.285987,
+      "change_24h": 0.03908,
+      "market_cap": 27199996586
     },
     {
       "symbol": "zec",
-      "price": 1007.7,
-      "change_24h": 3.31411,
-      "market_cap": 17229845596
+      "price": 1023.28,
+      "change_24h": -2.26045,
+      "market_cap": 17498852389
     }
   ],
   "signal": {
-    "score": 10,
+    "score": 15,
     "label": "🟡 سیگنال صبر",
     "factors": [
       {
@@ -80,11 +80,11 @@
         "tone": "neutral"
       },
       {
-        "text": "روند بیتکوین: خنثی؛ +0.1% در ۷ روز",
+        "text": "روند بیتکوین: خنثی؛ -1.3% در ۷ روز",
         "tone": "neutral"
       },
       {
-        "text": "BTC -1.2% در ۲۴ ساعت",
+        "text": "BTC -3.6% در ۲۴ ساعت",
         "tone": "neutral"
       },
       {
@@ -96,12 +96,12 @@
         "tone": "neutral"
       },
       {
-        "text": "ستاره ثاقب (Shooting Star) — نشانه نزول",
-        "tone": "bearish"
+        "text": "دوجی (Doji) — تصمیمی",
+        "tone": "neutral"
       }
     ],
-    "confidence": 55,
-    "updated": "2027-01-01 00:41"
+    "confidence": 57,
+    "updated": "2027-01-01 08:25"
   },
   "whales": {
     "unconfirmed": {
@@ -118,260 +118,260 @@
   "news_investing": [],
   "news_bloomberg": [
     {
-      "title": "How the Stock Market Crash in ’87 Led to a Marriage Proposal",
+      "title": "چگونه سقوط بازار سهام در سال 87 منجر به پیشنهاد ازدواج شد؟",
       "date": "Thu, 31 Dec 2026",
       "source": "Bloomberg"
     },
     {
-      "title": "Emerging Stocks Clutch Fourth Year of Gains as نفت Heralds Risk",
+      "title": "سهام نوظهور چهارمین سال سود را به عنوان نفت هرالد ریسک می کند",
       "date": "Thu, 31 Dec 2026",
       "source": "Bloomberg"
     },
     {
-      "title": "Stocks Slide as نفت Surges on Fresh War Worries",
+      "title": "با افزایش قیمت نفت به دلیل نگرانی‌های جنگ جدید، سهام سقوط می‌کند",
       "date": "Thu, 31 Dec 2026",
       "source": "Bloomberg"
     },
     {
-      "title": "Stocks Slide as نفت Surges on Fresh War Worries: Markets Wrap",
+      "title": "با افزایش قیمت نفت به دلیل نگرانی‌های جنگ جدید: بازارها به هم می‌رسند، سهام سقوط می‌کند",
       "date": "Wed, 30 Dec 2026",
       "source": "Bloomberg"
     },
     {
-      "title": "نفت Ends Year With Another Jolt as Market Braces For Oversupply",
+      "title": "نفت سال را با ضربه‌ای دیگر به پایان می‌رساند تا بازار برای مازاد عرضه آماده شود",
       "date": "Wed, 30 Dec 2026",
       "source": "Bloomberg"
     },
     {
-      "title": "خزانه‌داری آمریکا Benchmark Ends the Year at Highest Level Since 1999",
+      "title": "معیار خزانه داری ایالات متحده سال را در بالاترین سطح از سال 1999 به پایان می رساند",
       "date": "Thu, 31 Dec 2026",
       "source": "Bloomberg"
     }
   ],
   "news": [
     {
-      "title": "How the Stock Market Crash in ’87 Led to a Marriage Proposal",
+      "title": "چگونه سقوط بازار سهام در سال 87 منجر به پیشنهاد ازدواج شد؟",
       "date": "Thu, 31 Dec 2026",
       "source": "Bloomberg"
     },
     {
-      "title": "Emerging Stocks Clutch Fourth Year of Gains as نفت Heralds Risk",
+      "title": "سهام نوظهور چهارمین سال سود را به عنوان نفت هرالد ریسک می کند",
       "date": "Thu, 31 Dec 2026",
       "source": "Bloomberg"
     },
     {
-      "title": "Stocks Slide as نفت Surges on Fresh War Worries",
+      "title": "با افزایش قیمت نفت به دلیل نگرانی‌های جنگ جدید، سهام سقوط می‌کند",
       "date": "Thu, 31 Dec 2026",
       "source": "Bloomberg"
     },
     {
-      "title": "Stocks Slide as نفت Surges on Fresh War Worries: Markets Wrap",
+      "title": "با افزایش قیمت نفت به دلیل نگرانی‌های جنگ جدید: بازارها به هم می‌رسند، سهام سقوط می‌کند",
       "date": "Wed, 30 Dec 2026",
       "source": "Bloomberg"
     },
     {
-      "title": "نفت Ends Year With Another Jolt as Market Braces For Oversupply",
+      "title": "نفت سال را با ضربه‌ای دیگر به پایان می‌رساند تا بازار برای مازاد عرضه آماده شود",
       "date": "Wed, 30 Dec 2026",
       "source": "Bloomberg"
     },
     {
-      "title": "خزانه‌داری آمریکا Benchmark Ends the Year at Highest Level Since 1999",
+      "title": "معیار خزانه داری ایالات متحده سال را در بالاترین سطح از سال 1999 به پایان می رساند",
       "date": "Thu, 31 Dec 2026",
       "source": "Bloomberg"
     }
   ],
   "trends": {
-    "updated": "2027-01-01 00:41",
+    "updated": "2027-01-01 08:25",
     "gainers_24h": [
       {
-        "symbol": "cc",
-        "name": "Canton",
-        "price": 0.104552,
-        "chg": 6.22
+        "symbol": "figr_heloc",
+        "name": "Figure Heloc",
+        "price": 1.04,
+        "chg": 1.26
       },
       {
         "symbol": "hype",
         "name": "Hyperliquid",
-        "price": 70.12,
-        "chg": 4.83
+        "price": 70.3,
+        "chg": 1.01
       },
       {
-        "symbol": "zec",
-        "name": "Zcash",
-        "price": 1007.7,
-        "chg": 3.31
+        "symbol": "leo",
+        "name": "LEO Token",
+        "price": 9.09,
+        "chg": 0.61
       },
       {
-        "symbol": "figr_heloc",
-        "name": "Figure Heloc",
-        "price": 1.034,
-        "chg": 2.52
+        "symbol": "xmr",
+        "name": "Monero",
+        "price": 401.53,
+        "chg": 0.39
       },
       {
-        "symbol": "okb",
-        "name": "OKB",
-        "price": 90.99,
-        "chg": 1.88
+        "symbol": "xaut",
+        "name": "Tether Gold",
+        "price": 3564.21,
+        "chg": 0.28
       }
     ],
     "losers_24h": [
       {
-        "symbol": "pepe",
-        "name": "Pepe",
-        "price": 3.73e-06,
-        "chg": -8.09
-      },
-      {
-        "symbol": "ena",
-        "name": "Ethena",
-        "price": 0.121896,
-        "chg": -6.35
-      },
-      {
         "symbol": "hbar",
         "name": "Hedera",
-        "price": 0.04295595,
-        "chg": -5.85
+        "price": 0.0433257,
+        "chg": -4.96
       },
       {
-        "symbol": "link",
-        "name": "Chainlink",
-        "price": 7.41,
+        "symbol": "ltc",
+        "name": "Litecoin",
+        "price": 39.73,
         "chg": -4.47
+      },
+      {
+        "symbol": "bch",
+        "name": "Bitcoin Cash",
+        "price": 184.34,
+        "chg": -4.01
       },
       {
         "symbol": "vvv",
         "name": "Venice Token",
-        "price": 34.74,
-        "chg": -3.87
+        "price": 35.22,
+        "chg": -4.0
+      },
+      {
+        "symbol": "link",
+        "name": "Chainlink",
+        "price": 7.44,
+        "chg": -3.72
       }
     ],
     "gainers_7d": [
       {
-        "symbol": "cc",
-        "name": "Canton",
-        "price": 0.104552,
-        "chg": 31.88
-      },
-      {
         "symbol": "zec",
         "name": "Zcash",
-        "price": 1007.7,
-        "chg": 25.71
+        "price": 1023.28,
+        "chg": 25.04
+      },
+      {
+        "symbol": "cc",
+        "name": "Canton",
+        "price": 0.104594,
+        "chg": 24.62
       },
       {
         "symbol": "near",
         "name": "NEAR Protocol",
-        "price": 2.5,
-        "chg": 11.63
+        "price": 2.57,
+        "chg": 14.0
       },
       {
         "symbol": "okb",
         "name": "OKB",
-        "price": 90.99,
-        "chg": 8.45
+        "price": 91.86,
+        "chg": 10.41
       },
       {
-        "symbol": "uni",
-        "name": "Uniswap",
-        "price": 4.79,
-        "chg": 7.85
+        "symbol": "vvv",
+        "name": "Venice Token",
+        "price": 35.22,
+        "chg": 8.04
       }
     ],
     "losers_7d": [
       {
         "symbol": "xlm",
         "name": "Stellar",
-        "price": 0.106111,
-        "chg": -10.88
+        "price": 0.106589,
+        "chg": -11.92
       },
       {
         "symbol": "hbar",
         "name": "Hedera",
-        "price": 0.04295595,
-        "chg": -9.49
-      },
-      {
-        "symbol": "xrp",
-        "name": "XRP",
-        "price": 0.74089,
-        "chg": -8.54
-      },
-      {
-        "symbol": "shib",
-        "name": "Shiba Inu",
-        "price": 2.97e-06,
-        "chg": -7.94
-      },
-      {
-        "symbol": "doge",
-        "name": "Dogecoin",
-        "price": 0.04609572,
-        "chg": -7.56
-      }
-    ],
-    "gainers_30d": [
-      {
-        "symbol": "cc",
-        "name": "Canton",
-        "price": 0.104552,
-        "chg": 43.18
-      },
-      {
-        "symbol": "vvv",
-        "name": "Venice Token",
-        "price": 34.74,
-        "chg": 41.33
-      },
-      {
-        "symbol": "zec",
-        "name": "Zcash",
-        "price": 1007.7,
-        "chg": 21.74
+        "price": 0.0433257,
+        "chg": -9.83
       },
       {
         "symbol": "ena",
         "name": "Ethena",
-        "price": 0.121896,
-        "chg": 16.09
+        "price": 0.122968,
+        "chg": -9.27
+      },
+      {
+        "symbol": "xrp",
+        "name": "XRP",
+        "price": 0.743246,
+        "chg": -9.22
+      },
+      {
+        "symbol": "shib",
+        "name": "Shiba Inu",
+        "price": 2.98e-06,
+        "chg": -8.24
+      }
+    ],
+    "gainers_30d": [
+      {
+        "symbol": "vvv",
+        "name": "Venice Token",
+        "price": 35.22,
+        "chg": 43.62
+      },
+      {
+        "symbol": "cc",
+        "name": "Canton",
+        "price": 0.104594,
+        "chg": 39.85
+      },
+      {
+        "symbol": "zec",
+        "name": "Zcash",
+        "price": 1023.28,
+        "chg": 27.01
+      },
+      {
+        "symbol": "ena",
+        "name": "Ethena",
+        "price": 0.122968,
+        "chg": 16.06
       },
       {
         "symbol": "pepe",
         "name": "Pepe",
-        "price": 3.73e-06,
-        "chg": 7.74
+        "price": 3.76e-06,
+        "chg": 8.6
       }
     ],
     "losers_30d": [
       {
         "symbol": "gram",
         "name": "Gram (prev. Toncoin)",
-        "price": 0.69309,
-        "chg": -29.39
-      },
-      {
-        "symbol": "xrp",
-        "name": "XRP",
-        "price": 0.74089,
-        "chg": -21.92
-      },
-      {
-        "symbol": "near",
-        "name": "NEAR Protocol",
-        "price": 2.5,
-        "chg": -21.7
-      },
-      {
-        "symbol": "doge",
-        "name": "Dogecoin",
-        "price": 0.04609572,
-        "chg": -21.26
+        "price": 0.697308,
+        "chg": -28.66
       },
       {
         "symbol": "qnt",
         "name": "Quant",
-        "price": 114.8,
-        "chg": -20.46
+        "price": 113.81,
+        "chg": -23.17
+      },
+      {
+        "symbol": "doge",
+        "name": "Dogecoin",
+        "price": 0.04639097,
+        "chg": -21.99
+      },
+      {
+        "symbol": "xrp",
+        "name": "XRP",
+        "price": 0.743246,
+        "chg": -21.57
+      },
+      {
+        "symbol": "bnb",
+        "name": "BNB",
+        "price": 462.77,
+        "chg": -18.38
       }
     ]
   }
