@@ -1,90 +1,90 @@
 {
-  "timestamp": "2027-01-01 23:42",
+  "timestamp": "2027-01-02 06:27",
   "usd_sell": 296000,
   "usd_buy": 295800,
-  "gold_18k": 25190452,
-  "btc_usd": 47177.7,
-  "fear_greed": 19,
-  "btc_dominance": 53.7,
-  "market_cap": 1770000000000.0,
-  "market_volume": 40000000000.0,
-  "market_change": -5.94,
+  "gold_18k": 24862643,
+  "btc_usd": 46898.49,
+  "fear_greed": 12,
+  "btc_dominance": 53.8,
+  "market_cap": 1750000000000.0,
+  "market_volume": 50000000000.0,
+  "market_change": -6.08,
   "top10": [
     {
       "symbol": "btc",
-      "price": 47208,
-      "change_24h": -4.02247,
-      "market_cap": 949915459591
+      "price": 46920,
+      "change_24h": -4.74351,
+      "market_cap": 944594863380
     },
     {
       "symbol": "eth",
-      "price": 1542.73,
-      "change_24h": -3.14545,
-      "market_cap": 188709620086
+      "price": 1526.63,
+      "change_24h": -4.53625,
+      "market_cap": 186846798329
     },
     {
       "symbol": "usdt",
-      "price": 0.999276,
-      "change_24h": 0.0287,
-      "market_cap": 169177295575
+      "price": 0.999242,
+      "change_24h": 0.01513,
+      "market_cap": 169118011709
     },
     {
       "symbol": "usdc",
-      "price": 0.999791,
-      "change_24h": 0.01386,
-      "market_cap": 68786864090
+      "price": 0.999749,
+      "change_24h": -0.00401,
+      "market_cap": 68759392302
     },
     {
       "symbol": "bnb",
-      "price": 448.46,
-      "change_24h": -2.89976,
-      "market_cap": 58973363264
+      "price": 446.17,
+      "change_24h": -3.51368,
+      "market_cap": 58712540679
     },
     {
       "symbol": "xrp",
-      "price": 0.726965,
-      "change_24h": -1.46353,
-      "market_cap": 46341388077
+      "price": 0.718799,
+      "change_24h": -3.07657,
+      "market_cap": 45844815022
     },
     {
       "symbol": "sol",
-      "price": 58.46,
-      "change_24h": -1.82712,
-      "market_cap": 34889495188
+      "price": 57.53,
+      "change_24h": -4.15821,
+      "market_cap": 34358345620
     },
     {
       "symbol": "figr_heloc",
       "price": 1.068,
-      "change_24h": 3.43247,
-      "market_cap": 30940633229
+      "change_24h": 2.73489,
+      "market_cap": 30943161701
     },
     {
       "symbol": "trx",
-      "price": 0.285072,
-      "change_24h": -0.34921,
-      "market_cap": 27110660127
+      "price": 0.281896,
+      "change_24h": -1.51755,
+      "market_cap": 26817252224
     },
     {
-      "symbol": "zec",
-      "price": 992.74,
-      "change_24h": -1.6436,
-      "market_cap": 16975763896
+      "symbol": "hype",
+      "price": 68.58,
+      "change_24h": -2.59522,
+      "market_cap": 16087812778
     }
   ],
   "signal": {
-    "score": -5,
+    "score": 15,
     "label": "🟡 سیگنال صبر",
     "factors": [
       {
-        "text": "ترس شدید (19/100)",
+        "text": "ترس شدید (12/100)",
         "tone": "neutral"
       },
       {
-        "text": "روند بیتکوین: خنثی؛ -5.2% در ۷ روز",
+        "text": "روند بیتکوین: خنثی؛ -4.1% در ۷ روز",
         "tone": "neutral"
       },
       {
-        "text": "BTC -4.6% در ۲۴ ساعت",
+        "text": "BTC -4.5% در ۲۴ ساعت",
         "tone": "neutral"
       },
       {
@@ -92,16 +92,12 @@
         "tone": "neutral"
       },
       {
-        "text": "معتدل: 55",
+        "text": "معتدل: 50",
         "tone": "neutral"
-      },
-      {
-        "text": "سه کلاغ سیاه (Three Black Crows) — نشانه نزول",
-        "tone": "bearish"
       }
     ],
-    "confidence": 52,
-    "updated": "2027-01-01 23:43"
+    "confidence": 57,
+    "updated": "2027-01-02 06:27"
   },
   "whales": {
     "unconfirmed": {
@@ -117,8 +113,13 @@
   },
   "news_investing": [
     {
-      "title": "بیت‌کوین سال 2027 را با زیان آغاز می کند زیرا سال جدید نوید درد نرخ بیشتر است",
-      "date": "2027-01-01 22:47",
+      "title": "با تشدید جنگ در ایران و نگرانی از افزایش نرخ بهره فدرال رزرو، بیت‌کوین به زیر 47000 دلار سقوط کرد",
+      "date": "2027-01-02 05:52",
+      "source": "Investing.com"
+    },
+    {
+      "title": "حملات مجدد به ایران فشار صعودی جدیدی بر قیمت نفت وارد کرد",
+      "date": "2027-01-02 04:42",
       "source": "Investing.com"
     },
     {
@@ -129,25 +130,50 @@
     {
       "title": "PMI تولیدی و فدرال رزرو از جمله رویدادهای اقتصادی که قرار است روز دوشنبه برگزار شود",
       "date": "2027-01-01 19:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "BYD به عنوان چهارمین خودروساز بزرگ برزیل، سال 2026 را به پایان می رساند و سهم بازار را تقریبا دو برابر می کند",
-      "date": "2027-01-01 16:42",
       "source": "Investing.com"
     }
   ],
   "news_bloomberg": [
     {
-      "title": "ترامپ می گوید آمریکا در ایران حملات موشکی و پهپادی انجام می دهد",
-      "date": "Fri, 01 Jan 2027",
+      "title": "خطوط هوایی هند با شعله ور شدن درگیری با ایران با اختلالاتی مواجه می شوند",
+      "date": "Sat, 02 Jan 2027",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "ایران بنادر نفتی خلیج فارس را پس از حمله مجدد آمریکا به اسرائیل تهدید کرد",
+      "date": "Sat, 02 Jan 2027",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "آمریکا و اسرائیل درگیری با ایران را دوباره شعله ور می کنند: آنچه تاکنون می دانیم",
+      "date": "Sat, 02 Jan 2027",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "امارات متحده عربی حریم هوایی خود را با شروع درگیری جدید با ایران تا حدی می بندد",
+      "date": "Sat, 02 Jan 2027",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "تحلیلگران: سهام آسیایی با فشار مواجه می شوند و ممکن است دلار برای ایران افزایش یابد",
+      "date": "Sat, 02 Jan 2027",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "آمریکا و اسرائیل درگیری با ایران را دوباره شعله ور می کنند",
+      "date": "Sat, 02 Jan 2027",
       "source": "Bloomberg"
     }
   ],
   "news": [
     {
-      "title": "بیت‌کوین سال 2027 را با زیان آغاز می کند زیرا سال جدید نوید درد نرخ بیشتر است",
-      "date": "2027-01-01 22:47",
+      "title": "با تشدید جنگ در ایران و نگرانی از افزایش نرخ بهره فدرال رزرو، بیت‌کوین به زیر 47000 دلار سقوط کرد",
+      "date": "2027-01-02 05:52",
+      "source": "Investing.com"
+    },
+    {
+      "title": "حملات مجدد به ایران فشار صعودی جدیدی بر قیمت نفت وارد کرد",
+      "date": "2027-01-02 04:42",
       "source": "Investing.com"
     },
     {
@@ -161,208 +187,228 @@
       "source": "Investing.com"
     },
     {
-      "title": "BYD به عنوان چهارمین خودروساز بزرگ برزیل، سال 2026 را به پایان می رساند و سهم بازار را تقریبا دو برابر می کند",
-      "date": "2027-01-01 16:42",
-      "source": "Investing.com"
+      "title": "خطوط هوایی هند با شعله ور شدن درگیری با ایران با اختلالاتی مواجه می شوند",
+      "date": "Sat, 02 Jan 2027",
+      "source": "Bloomberg"
     },
     {
-      "title": "ترامپ می گوید آمریکا در ایران حملات موشکی و پهپادی انجام می دهد",
-      "date": "Fri, 01 Jan 2027",
+      "title": "ایران بنادر نفتی خلیج فارس را پس از حمله مجدد آمریکا به اسرائیل تهدید کرد",
+      "date": "Sat, 02 Jan 2027",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "آمریکا و اسرائیل درگیری با ایران را دوباره شعله ور می کنند: آنچه تاکنون می دانیم",
+      "date": "Sat, 02 Jan 2027",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "امارات متحده عربی حریم هوایی خود را با شروع درگیری جدید با ایران تا حدی می بندد",
+      "date": "Sat, 02 Jan 2027",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "تحلیلگران: سهام آسیایی با فشار مواجه می شوند و ممکن است دلار برای ایران افزایش یابد",
+      "date": "Sat, 02 Jan 2027",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "آمریکا و اسرائیل درگیری با ایران را دوباره شعله ور می کنند",
+      "date": "Sat, 02 Jan 2027",
       "source": "Bloomberg"
     }
   ],
   "trends": {
-    "updated": "2027-01-01 23:42",
+    "updated": "2027-01-02 06:27",
     "gainers_24h": [
-      {
-        "symbol": "qnt",
-        "name": "Quant",
-        "price": 120.19,
-        "chg": 5.24
-      },
-      {
-        "symbol": "vvv",
-        "name": "Venice Token",
-        "price": 36.32,
-        "chg": 4.29
-      },
       {
         "symbol": "figr_heloc",
         "name": "Figure Heloc",
         "price": 1.068,
-        "chg": 3.43
+        "chg": 2.73
       },
       {
-        "symbol": "near",
-        "name": "NEAR Protocol",
-        "price": 2.59,
-        "chg": 3.23
+        "symbol": "vvv",
+        "name": "Venice Token",
+        "price": 36.17,
+        "chg": 2.14
       },
       {
-        "symbol": "ena",
-        "name": "Ethena",
-        "price": 0.123393,
-        "chg": 1.08
+        "symbol": "qnt",
+        "name": "Quant",
+        "price": 115.74,
+        "chg": 1.93
+      },
+      {
+        "symbol": "eursafo",
+        "name": "Spiko Amundi Overnight Swap Fund (EUR)",
+        "price": 1.078,
+        "chg": 0.09
+      },
+      {
+        "symbol": "u",
+        "name": "United Stables",
+        "price": 0.999695,
+        "chg": 0.03
       }
     ],
     "losers_24h": [
       {
-        "symbol": "cc",
-        "name": "Canton",
-        "price": 0.099437,
-        "chg": -9.16
+        "symbol": "zec",
+        "name": "Zcash",
+        "price": 906.38,
+        "chg": -10.87
       },
       {
-        "symbol": "tao",
-        "name": "Bittensor",
-        "price": 144.56,
-        "chg": -7.09
+        "symbol": "cc",
+        "name": "Canton",
+        "price": 0.096795,
+        "chg": -6.67
+      },
+      {
+        "symbol": "uni",
+        "name": "Uniswap",
+        "price": 4.52,
+        "chg": -6.37
       },
       {
         "symbol": "doge",
         "name": "Dogecoin",
-        "price": 0.04372464,
-        "chg": -4.88
+        "price": 0.04381362,
+        "chg": -5.31
       },
       {
-        "symbol": "btc",
-        "name": "Bitcoin",
-        "price": 47208,
-        "chg": -4.02
-      },
-      {
-        "symbol": "wbt",
-        "name": "WhiteBIT Coin",
-        "price": 48.14,
-        "chg": -3.88
+        "symbol": "sui",
+        "name": "Sui",
+        "price": 0.523904,
+        "chg": -4.94
       }
     ],
     "gainers_7d": [
       {
         "symbol": "zec",
         "name": "Zcash",
-        "price": 992.74,
-        "chg": 21.89
-      },
-      {
-        "symbol": "cc",
-        "name": "Canton",
-        "price": 0.099437,
-        "chg": 15.64
-      },
-      {
-        "symbol": "near",
-        "name": "NEAR Protocol",
-        "price": 2.59,
-        "chg": 14.74
+        "price": 906.38,
+        "chg": 13.39
       },
       {
         "symbol": "vvv",
         "name": "Venice Token",
-        "price": 36.32,
-        "chg": 13.13
+        "price": 36.17,
+        "chg": 10.61
+      },
+      {
+        "symbol": "near",
+        "name": "NEAR Protocol",
+        "price": 2.48,
+        "chg": 9.3
       },
       {
         "symbol": "okb",
         "name": "OKB",
-        "price": 88.42,
-        "chg": 8.51
+        "price": 87.11,
+        "chg": 7.48
+      },
+      {
+        "symbol": "cc",
+        "name": "Canton",
+        "price": 0.096795,
+        "chg": 7.07
       }
     ],
     "losers_7d": [
       {
         "symbol": "tao",
         "name": "Bittensor",
-        "price": 144.56,
-        "chg": -15.66
-      },
-      {
-        "symbol": "doge",
-        "name": "Dogecoin",
-        "price": 0.04372464,
-        "chg": -12.72
-      },
-      {
-        "symbol": "xlm",
-        "name": "Stellar",
-        "price": 0.104405,
-        "chg": -11.5
+        "price": 147.01,
+        "chg": -14.18
       },
       {
         "symbol": "hbar",
         "name": "Hedera",
-        "price": 0.04197888,
-        "chg": -10.8
+        "price": 0.04138917,
+        "chg": -11.46
+      },
+      {
+        "symbol": "doge",
+        "name": "Dogecoin",
+        "price": 0.04381362,
+        "chg": -11.22
+      },
+      {
+        "symbol": "xlm",
+        "name": "Stellar",
+        "price": 0.103392,
+        "chg": -10.64
       },
       {
         "symbol": "xrp",
         "name": "XRP",
-        "price": 0.726965,
-        "chg": -10.74
+        "price": 0.718799,
+        "chg": -10.38
       }
     ],
     "gainers_30d": [
       {
         "symbol": "vvv",
         "name": "Venice Token",
-        "price": 36.32,
-        "chg": 57.16
+        "price": 36.17,
+        "chg": 58.83
       },
       {
         "symbol": "cc",
         "name": "Canton",
-        "price": 0.099437,
-        "chg": 32.55
+        "price": 0.096795,
+        "chg": 28.37
       },
       {
         "symbol": "zec",
         "name": "Zcash",
-        "price": 992.74,
-        "chg": 28.13
+        "price": 906.38,
+        "chg": 18.88
       },
       {
         "symbol": "ena",
         "name": "Ethena",
-        "price": 0.123393,
-        "chg": 17.36
+        "price": 0.117571,
+        "chg": 11.64
       },
       {
         "symbol": "hype",
         "name": "Hyperliquid",
-        "price": 70.4,
-        "chg": 7.86
+        "price": 68.58,
+        "chg": 6.96
       }
     ],
     "losers_30d": [
       {
         "symbol": "gram",
         "name": "Gram (prev. Toncoin)",
-        "price": 0.686984,
-        "chg": -25.93
+        "price": 0.672043,
+        "chg": -27.34
       },
       {
         "symbol": "doge",
         "name": "Dogecoin",
-        "price": 0.04372464,
-        "chg": -25.16
-      },
-      {
-        "symbol": "tao",
-        "name": "Bittensor",
-        "price": 144.56,
-        "chg": -22.16
-      },
-      {
-        "symbol": "xrp",
-        "name": "XRP",
-        "price": 0.726965,
-        "chg": -21.83
+        "price": 0.04381362,
+        "chg": -23.92
       },
       {
         "symbol": "near",
         "name": "NEAR Protocol",
-        "price": 2.59,
-        "chg": -21.06
+        "price": 2.48,
+        "chg": -23.7
+      },
+      {
+        "symbol": "xrp",
+        "name": "XRP",
+        "price": 0.718799,
+        "chg": -22.07
+      },
+      {
+        "symbol": "sui",
+        "name": "Sui",
+        "price": 0.523904,
+        "chg": -20.76
       }
     ]
   }
